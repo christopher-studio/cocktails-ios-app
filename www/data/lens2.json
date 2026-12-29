@@ -1,0 +1,1743 @@
+{
+ "mains": {
+  "alexander": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The cream would taste heavy and warm without the shake’s full chill, and the nutmeg reads cleaner on a cold surface.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。クリームはシェイクの強い冷却なしでは重く生温く感じられ、ナツメグは冷えた表面でこそ澄んで香る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "americano": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The soda splash is only the first dilution — the cubes keep lengthening it, so the last sip is the lightest and coldest-bitter balance shifts as it sits.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。ソーダは最初の加水にすぎず、氷が溶けるほど軽くなる。最後の一口が最も軽く、苦味の釣り合いも時間で移る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "angel-face": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Three fruit spirits with no acid need the shake’s deep chill to stay taut rather than jammy.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。酸のない果実系スピリッツ3種は、シェイクの深い冷却でこそジャムのようにならず引き締まる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "aviation": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Cracked ice is specified — its extra surface chills fast and adds a touch more water, softening the violette’s perfume into the citrus.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。クラックドアイス指定には意味がある。表面積の分だけ速く冷え、加水が少し増えてバイオレットの香りが柑橘へ柔らかく溶ける",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "First printed by Hugo Ensslin in 1916, before Prohibition — then the era unmade it in its own country: crème de violette effectively vanished from the American market during the dry years, so the drink could not be made as written and faded from US bars while its gin-sour frame survived without it.",
+    "ja": "初出は禁酒法前の1916年、Hugo Ensslin の本。しかし時代は本国でこの一杯を解体した。禁酒法期にクレーム・ド・ヴィオレットは米国の市場から実質消え、レシピどおりに作れなくなり、ジンサワーの骨格だけがバイオレットなしで生き延びた。",
+    "src": "Recipes for Mixed Drinks (1916)"
+   }
+  },
+  "between-the-sheets": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Two base spirits meet only in the shaker; the shake’s dilution is what marries rum and cognac into one voice.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。2つのベースが出会うのはシェイカーの中だけ。その加水がラムとコニャックを1つの声にまとめ上げる",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Paris, around 1930, in the exile years — commonly credited to Harry MacElhone of Harry’s New York Bar, where American drinkers and American bartenders had both washed up. Rum joins cognac in a Sidecar frame: an expatriate drink, mixed in a city where both spirits were legal and plentiful.",
+    "ja": "亡命の時代のパリ、1930年頃。Harry’s New York Bar の Harry MacElhone の作とされることが多い。米国の飲み手も作り手も流れ着いた街で、サイドカーの骨格にラムとコニャックが同居する。どちらのスピリッツも合法で豊富な街で生まれた、亡命者の一杯。",
+    "src": "General"
+   }
+  },
+  "boulevardier": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred away from its serving ice — served up — so the dilution is fixed at the strain: bourbon’s sweetness is levelled before the glass, and nothing softens it afterwards.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。提供グラスの氷から離れてステアし、アップで出す。加水は濾す瞬間に固定され、バーボンの甘さはグラスの前で釣り合わされ、後からは和らがない",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Printed in Harry MacElhone’s Barflies and Cocktails (Paris, 1927) and credited there to Erskine Gwynne, an American expatriate magazine editor. While the US was dry, Paris bars were writing down drinks like this one — bourbon, Campari and vermouth — that America would only meet properly after Repeal.",
+    "ja": "Harry MacElhone の『Barflies and Cocktails』（パリ、1927年）に、米国の亡命編集者 Erskine Gwynne の作として掲載された。米国が乾いている間、パリのバーはこういう一杯を書き留めていた。バーボン、カンパリ、ベルモット。米国が正式に出会うのは禁酒法明けになる。",
+    "src": "Barflies and Cocktails (1927)"
+   }
+  },
+  "brandy-crusta": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. A gentle mixing-glass chill keeps the cognac’s edges polished rather than beaten, so the sugared rim is met by a drink still at full voice.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ミキシンググラスで静かに冷やすことでコニャックの角が磨かれ、砂糖の縁に届く一杯は声量を保ったままになる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "casino": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken, then served on the rocks — dilution runs twice: once in the tin, then slowly in the glass, so the Old Tom softens as you drink.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。シェイクしてからロックで出す。加水は2度走る。缶の中で一度、グラスでゆっくりもう一度。オールドトムは飲むほどに柔らかくなる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "clover-club": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The raspberry and egg white need the shake twice over — once for chill and dilution, once for the foam that carries the colour.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。ラズベリーと卵白にはシェイクが二重に要る。冷却と加水のため、そして色を運ぶ泡のため",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Older than the era — named for a Philadelphia men’s club and in print by 1908 — but the dry years are when this gin sour had to survive underground, in speakeasies where gin was the easiest spirit to fake and raspberry and egg white made rough gin taste like a occasion. A pre-Prohibition drink that lived through Prohibition.",
+    "ja": "時代より古い一杯。フィラデルフィアの紳士クラブの名を取り、1908年には印刷記録がある。しかし禁酒法期、このジンサワーは地下で生き延びなければならなかった。ジンは最も偽造しやすいスピリッツで、ラズベリーと卵白が粗いジンを「晴れの一杯」に変えた。禁酒法前に生まれ、禁酒法を生き延びた一杯。",
+    "src": "General"
+   }
+  },
+  "daiquiri": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The sugar is dissolved before the ice arrives so the shake spends all its energy on chill and dilution, not on undissolved crystals.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。氷が来る前に砂糖を溶かすから、シェイクの力は全て冷却と加水に使われ、溶け残りの粒に邪魔されない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "dry-martini": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. At 6:1 the stir is the whole recipe: 30–45 seconds decides whether the gin lands silky at −3°C or warm and harsh.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。6:1ではステアこそがレシピの全て。30〜45秒が、ジンが−3℃で絹のようになるか、生温く荒くなるかを決める",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "gin-fizz": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Served with no ice in the glass, so every degree of cold must be banked in the shake — the soda only lifts what the ice already paid for.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。グラスに氷は残らない。冷たさは全てシェイクで前払いし、ソーダは氷が既に買ったものを引き上げるだけ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "hanky-panky": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Fernet’s bitterness turns aggressive when warm; the stir’s chill files it down to a dark seasoning.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。フェルネットの苦味は温いと攻撃的になる。ステアの冷たさがそれを削り、暗い調味料の位置に戻す",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Created at the Savoy’s American Bar in London by Ada Coleman, its head bartender, for the actor Charles Hawtrey. The exact year is not documented — Coleman ran that bar from 1903 to 1926, and the drink is usually placed in the 1920s, when London’s American Bar was serving the drinkers Prohibition had displaced.",
+    "ja": "ロンドン、Savoy の American Bar で、ヘッドバーテンダー Ada Coleman が俳優 Charles Hawtrey のために創作した。正確な年は記録されていない。彼女の在任は1903年から1926年で、一杯は1920年代とされることが多い。当時の American Bar は、禁酒法に追われた飲み手を受け入れていた。",
+    "src": "General"
+   }
+  },
+  "john-collins": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built over ice at full length — the drinker watches dilution happen: the first sips are the strongest, the melt is part of the serve.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。氷の上に組み立てるロングドリンク。加水は飲む人の目の前で進み、最初の一口が最も強く、溶けること自体が提供の一部",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "last-word": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Four equal, powerful pours need the shake’s extra water — undiluted, the Chartreuse and maraschino would shout over the lime.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。同量の強い4素材にはシェイクの多めの加水が要る。薄まらなければシャルトリューズとマラスキーノがライムを圧倒する",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Not born in Prohibition but carried by it: created at the Detroit Athletic Club around 1915, it was spread across the country by vaudeville performer Frank Fogarty in the years just before and during the ban — then, like much of the era’s repertoire, it nearly vanished after the Second World War until Seattle bartender Murray Stenson revived it in 2004.",
+    "ja": "禁酒法生まれではないが、禁酒法に運ばれた一杯。1915年頃デトロイト・アスレチック・クラブで生まれ、ヴォードヴィル芸人 Frank Fogarty が禁酒法前夜から期中にかけて全米へ広めた。その後は時代のレパートリーの多くと同様に第二次大戦後ほぼ消え、2004年にシアトルの Murray Stenson が復活させた。",
+    "src": "General"
+   }
+  },
+  "manhattan": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. The classic stir numbers live here: about 30 seconds to roughly −3°C and a fifth of the glass as melt water — change the stir and you change the drink.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ステアの古典的な数字はここにある。約30秒でおよそ−3℃、グラスの約5分の1が溶けた水になる。ステアを変えれば一杯が変わる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "martinez": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Sweet vermouth at full volume would cloy warm; the stir keeps it cold enough to stay wine-like rather than syrup-like.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。スイートベルモットが同量入る一杯は、温ければ甘ったるくなる。ステアの冷たさがシロップではなくワインの顔を保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mary-pickford": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Pineapple juice foams and chills in the shake; served up, its cold is spent from the first sip, so it is a drink to drink promptly.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。パイナップルはシェイクで泡立ち冷える。アップで出せば冷たさは最初の一口から消費される。間を置かず飲む一杯",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Havana, 1920s — first noticed in print in Basil Woon’s When It’s Cocktail Time in Cuba (1928), a book openly selling Cuba as the place Americans could drink. Who mixed the first one is disputed — Eddie Woelke and Fred Kaufman are both credited — and the popular story that Pickford was in Havana for its invention is not corroborated, as the Mary Pickford Foundation’s own research notes.",
+    "ja": "ハバナ、1920年代。印刷での初出は Basil Woon の『When It’s Cocktail Time in Cuba』（1928年）が有力で、この本は「米国人が飲める場所」としてキューバを売り込む本だった。最初の作り手は Eddie Woelke 説と Fred Kaufman 説が併存し、Pickford 本人が発明の場にいたという定番の話は、Mary Pickford Foundation 自身の調査が裏付けなしとしている。",
+    "src": "When It’s Cocktail Time in Cuba (1928)"
+   }
+  },
+  "monkey-gland": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Orange juice and absinthe both need cold discipline — the shake’s dilution keeps the anise a perfume instead of a medicine.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。オレンジとアブサンはどちらも冷たさの規律が要る。シェイクの加水がアニスを薬ではなく香りに留める",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Paris, printed in Harry MacElhone’s Harry’s ABC of Mixing Cocktails (1922); a later account credits Frank Meier of the Ritz, so the authorship is disputed. The name mocks the era’s monkey-gland rejuvenation craze — in the dry years, a joke about eternal youth, served in a city where Americans could still legally order it.",
+    "ja": "パリ。Harry MacElhone の『Harry’s ABC of Mixing Cocktails』（1922年）に掲載。後年の証言では Ritz の Frank Meier の作ともされ、作者は諸説ある。名前は当時のサル腺移植の若返りブームへの皮肉。乾いた時代に、永遠の若さの冗談を、米国人がまだ合法に注文できた街で出す一杯。",
+    "src": "Harry’s ABC of Mixing Cocktails (1922)"
+   }
+  },
+  "negroni": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Equal parts built on ice: the cubes are the only dilution control, and the drink is designed to soften from first sip to last.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。同量配合を氷の上にビルド。加水の調整は氷だけが担い、最初から最後へ柔らかくなることが設計になっている",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "old-fashioned": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The whole drink is dilution management — sugar and bitters first, then ice and a gentle stir, and the skill is knowing when the melt has arrived.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。この一杯は加水管理そのもの。砂糖とビターズが先、氷と静かなステアが後。技は「溶けが届いた瞬間」を知ること",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "paradise": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The mildest acid in the canon — orange — means the shake’s chill, not acidity, does the sharpening.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。正典で最も穏やかな酸であるオレンジを使う以上、輪郭を締めるのは酸ではなくシェイクの冷たさ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "planters-punch": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The spec hands dilution to the maker — water, ice or juice — so the ice in the glass is a chosen strength, not an accident.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。加水は作り手に委ねられたレシピ。グラスの氷は偶然ではなく、選ばれた強さ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "porto-flip": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The yolk emulsifies only under a hard, cold shake; a warm flip is just sweet wine with egg in it.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。卵黄が乳化するのは強く冷たいシェイクの下だけ。温いフリップは卵入りの甘いワインにすぎない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "ramos-fizz": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Two minutes with ice, one minute dry — the longest ice contact in the canon, buying the chill and dilution that let soda lift a soufflé instead of a soup.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。氷と2分、ドライで1分。正典最長の氷との接触が、ソーダにスープではなくスフレを持ち上げさせる冷たさと加水を買う",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "remember-the-maine": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. The drink is stirred in one vessel while the absinthe rinse seasons another — its chill is completed before the two ever meet.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。一杯は一方の器でステアされ、アブサンのリンスはもう一方を調味する。2つが出会う前に冷たさは完成している",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rusty-nail": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Two pours over ice and nothing else — the melt is the only thing that ever softens the Drambuie’s honey.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。氷の上に2つの注ぎだけ。ドランブイの蜂蜜を和らげるのは、溶けていく氷だけ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sazerac": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. The serving glass is iced and rinsed while the drink is stirred elsewhere — two cold vessels, and the drink arrives with no ice to dilute it further.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。提供グラスは氷で冷やしてリンスし、一杯は別の器でステアする。冷えた器が2つ。氷は残らず、それ以上の加水は起きない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sidecar": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The 50:20:20 frame is balanced for a shaken dilution — serve it warmer or stronger and the lemon turns shrill.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。50:20:20の骨格はシェイクの加水を前提に釣り合っている。温く、あるいは濃く出せばレモンが甲高くなる",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "First printed in 1922, in both MacElhone’s and Vermeire’s London-published books, and claimed by bars in Paris and London — the dispute itself is the Prohibition story: with America dry, the argument over a great new drink happened entirely in the exile capitals, and the Sidecar came home with the travellers after Repeal.",
+    "ja": "初印刷は1922年、MacElhone と Vermeire のロンドン刊の本の両方に載り、発祥はパリとロンドンのバーが主張し合う。その争い自体が禁酒法の物語である。米国が乾いている間、偉大な新作を巡る議論は亡命先の首都だけで起き、一杯は禁酒法明けに旅行者と共に帰国した。",
+    "src": "General"
+   }
+  },
+  "stinger": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred and served up with no ice left to help — the stir’s own dilution is the only mellowing this two-ingredient digestif ever gets.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ステアしてアップ。助ける氷は残らない。この2材料の食後酒が得るまろやかさは、ステアの加水だけ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tuxedo": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Fractions of a spoon of absinthe and maraschino only read correctly at stir temperature — warm, the seasoning would dominate the gin.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。スプーンの分数で測るアブサンとマラスキーノは、ステアの温度でこそ正しく読める。温ければ調味がジンを支配する",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "vieux-carre": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. A split base of rye and cognac is glued by the stir’s measured water — too little and the seam shows, too much and both spirits thin out.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ライとコニャックの分割ベースを繋ぐのはステアの計られた水。少なければ継ぎ目が見え、多ければ両方のスピリッツが痩せる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "whiskey-sour": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken, then served over ice in the cobbler glass — the foam and chill come from the tin, the slow second dilution from the glass.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。シェイクして氷のグラスへ。泡と冷たさは缶から、ゆっくりした第二の加水はグラスから来る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "white-lady": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Gin in the Sidecar frame drinks drier, so the shake’s full dilution is what keeps the lemon and triple sec in proportion.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。サイドカーの骨格にジンを置くと全体が乾く。レモンとトリプルセックの釣り合いを保つのはシェイクの十分な加水",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Harry MacElhone again, in exile: he first made a White Lady with cognac in London in 1919, then rebuilt it with gin in Paris, the gin version appearing in print at the end of the 1920s. A drink redesigned mid-Prohibition by a bartender working two foreign capitals because his own country had closed its bars.",
+    "ja": "再び亡命先の Harry MacElhone。1919年にロンドンでコニャック版を作り、後にパリでジン版へ組み直し、ジン版は1920年代末に印刷に現れる。自国がバーを閉ざしたために2つの外国の首都で働くバーテンダーが、禁酒法の最中に設計し直した一杯。",
+    "src": "Barflies and Cocktails (1927)"
+   }
+  },
+  "bellini": {
+   "ice": {
+    "en": "The ice contact here is kept gentle on purpose — enough to chill, never enough to beat the wine’s gas out of it. Stirred gently with ice in a mixing glass — just enough contact to chill the purée without beating the Prosecco flat.",
+    "ja": "ここでの氷との接触は意図的に静か。冷やすには十分で、ワインのガスを叩き出すほどではない。ミキシンググラスで氷と静かにステア。ピューレを冷やすだけの接触で、プロセッコの泡を叩き潰さない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "black-russian": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Vodka and coffee liqueur over cubes: as the ice melts the coffee thins from syrup toward iced coffee — the drink’s whole arc.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。キューブの上にウォッカとコーヒーリキュール。氷が溶けるにつれコーヒーはシロップからアイスコーヒーへ薄まる。それがこの一杯の弧の全て",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bloody-mary": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Stirred gently, never shaken — tomato froths and thins if beaten, and the ice in the glass keeps seasoning the drink as it melts.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。シェイクではなく静かにステア。トマトは叩けば泡立ち薄まる。グラスの氷は溶けながら調味を続ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "caipirinha": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Cracked ice, not cubes — its fast melt is needed to soften raw lime and sugar into a drink rather than a marinade.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。キューブではなくクラックドアイス。速い溶けが、生のライムと砂糖をマリネではなく一杯へ変えるために要る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "cardinale": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Dry vermouth and half Campari make a tighter drink than the Negroni — the stir must chill it fully or the dryness reads as thinness.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ドライベルモットと半量のカンパリでネグローニより締まった一杯。ステアで十分に冷やさなければ、辛さは薄さに読めてしまう",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "corpse-reviver-2": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. A morning drink built on speed: the hard shake’s chill and water wake the citrus up and keep four strong pours from tasting medicinal.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。朝の一杯は速さが要。ハードシェイクの冷たさと水が柑橘を起こし、強い4つの注ぎを薬臭くしない",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "The Corpse Reviver family is older — morning “hair of the dog” drinks — but the No. 2 was fixed in print by Harry Craddock in The Savoy Cocktail Book (London, 1930). Craddock had left America in 1920 as Prohibition began; his warning stands in the book: four taken in swift succession will unrevive the corpse again.",
+    "ja": "コープスリバイバーの一家自体はもっと古い、朝の迎え酒。しかし No.2 を印刷で固定したのは Harry Craddock の『The Savoy Cocktail Book』（ロンドン、1930年）。Craddock は禁酒法が始まった1920年に米国を離れた。本には彼の警告が残る。4杯続けて飲めば、蘇った死体も再び倒れる。",
+    "src": "The Savoy Cocktail Book (1930)"
+   }
+  },
+  "cosmopolitan": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Citron vodka and cranberry both read sweet when warm; the shake’s deep chill is what keeps the glass tart and adult.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。シトロンウォッカもクランベリーも温いと甘く読める。大人の酸味を保つのはシェイクの深い冷却",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "cuba-libre": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. 120 ml of cola over ice — the melt steadily stretches an already long drink, so it is built strong enough to finish lighter than it starts.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。コーラ120mlを氷の上に。溶けは長い一杯をさらに伸ばし続ける。だから最初は、終わりより濃く組み立てる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "french-75": {
+   "ice": {
+    "en": "The ice contact here is kept gentle on purpose — enough to chill, never enough to beat the wine’s gas out of it. The sour is shaken cold first because the Champagne cannot be — all the chill the wine will ever meet is prepaid in the shaker.",
+    "ja": "ここでの氷との接触は意図的に静か。冷やすには十分で、ワインのガスを叩き出すほどではない。シャンパンは振れない。だからサワーを先に冷やして振る。ワインが出会う冷たさは全てシェイカーで前払いされる",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Born before the ban — named for the French 75mm field gun of the First World War and in print by 1922 — but its Prohibition life was in Paris, where American expatriates and travellers drank gin, lemon and Champagne legally while the same order at home was a crime. The recipe travelled back with them after 1933.",
+    "ja": "生まれは禁酒法前。第一次大戦のフランス75mm野砲にちなみ、1922年には印刷記録がある。しかし禁酒法期のその人生はパリにあった。米国人亡命者と旅行者が、本国では犯罪になる注文を合法に飲んだ街。レシピは1933年の後、彼らと共に米国へ戻った。",
+    "src": "General"
+   }
+  },
+  "french-connection": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Equal pours over ice, no acid, no bitters — only the melt stands between cognac and amaretto becoming a liqueur.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。同量を氷の上に。酸もビターズもない。コニャックとアマレットがリキュールになりきるのを防ぐのは、溶けていく氷だけ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "garibaldi": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The juice is aerated for texture, but the ice does the temperature work — over a long glass, the melt slowly thins the fluff back toward juice.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。ジュースの空気は質感のため。温度の仕事は氷がする。長いグラスの中で、溶けは泡立ちをゆっくりジュースへ戻していく",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "grasshopper": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Cream and two liqueurs shaken briskly — the brief, hard chill keeps a dessert from drinking like melted ice cream.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。クリームと2つのリキュールを手早くシェイク。短く強い冷却が、デザートを溶けたアイスクリームにしない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "hemingway-special": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. No sugar, double spirit in its legend — the shake’s dilution is the only softener a deliberately austere daiquiri allows itself.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。砂糖なし、伝説ではスピリッツ倍量。意図的に禁欲的なダイキリが許す唯一の柔軟剤は、シェイクの加水",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "horses-neck": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. A whole spiral of lemon peel perfumes the glass continuously while the cubes melt — scent and dilution run on the same clock.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。レモン1個分の螺旋がグラスに香り続け、氷が溶け続ける。香りと加水は同じ時計で進む",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "long-island-iced-tea": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Five spirits at 15 ml each are only drinkable because the glass is full of ice — the melt is what turns a dare into a long drink.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。15mlずつ5つのスピリッツが飲めるのは、グラスが氷で満ちているから。溶けが無茶をロングドリンクに変える",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mai-tai": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken and poured unstrained over ice — the shake’s ice keeps working in the glass, so the rum blend opens up as it dilutes.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。シェイクして濾さず氷へ注ぐ。シェイクの氷がグラスでも働き続け、ラムのブレンドは薄まりながら開いていく",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "margarita": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. A spirit-forward sour balanced for shaken dilution and served up — its cold is at its peak in the first minutes.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。スピリッツ主導のサワーはシェイクの加水で釣り合い、アップで出される。冷たさの頂点は最初の数分にある",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mint-julep": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. The frost on the metal cup is the thermometer: cracked ice and stirring until the outside whites over means temperature and dilution have arrived together.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。金属カップの霜が温度計。外側が白くなるまでクラックドアイスをステアすれば、温度と加水が同時に届いた合図",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mojito": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. The IBA method shakes the mint, then strains over fresh ice — two ice charges: one spent in the tin, one that lasts in the glass under the soda.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。IBA式はミントをシェイクし、新しい氷へ濾す。氷は2回分。缶で使い切る分と、ソーダの下でグラスに残る分",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "moscow-mule": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The copper cup sweats because the ginger beer is served at ice temperature — the melt keeps 120 ml of ginger lively instead of syrupy.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。銅のカップが汗をかくのは、ジンジャービアが氷温で出されるから。溶けが120mlのジンジャーをシロップではなく活き活きと保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pina-colada": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. The blender makes ice into texture — coconut and pineapple emulsify around the crystals, and the dilution is set by the machine’s seconds.",
+    "ja": "ブレンダーの中では、氷は道具であることをやめて材料になる。その量はレシピの一部。ブレンダーは氷を質感に変える。ココナッツとパイナップルが結晶の周りで乳化し、加水は機械の秒数で決まる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pisco-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. A whole egg white needs a hard, cold shake to build the canon’s fullest foam — the foam is also insulation, slowing the chill’s escape.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。卵白まる1個分の泡には強く冷たいシェイクが要る。その泡は断熱材でもあり、冷たさの逃げを遅らせる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rabo-de-galo": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Stirred briefly in its own rocks glass — a short, in-glass dilution that keeps the cachaça forward and the Cynar underneath.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。提供するロックグラスの中で短くステア。グラス内での短い加水が、カシャーサを前に、チナールを下に保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sea-breeze": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built at highball length over ice — the two juices start separate and the melt is what finally marries them over the vodka.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。氷の上にハイボールの長さでビルド。2つのジュースは別々に始まり、溶けていく氷がウォッカの上で最後に結び合わせる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sex-on-the-beach": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. All its sweetness comes from juices and schnapps, so the ice melt is the only brake — the drink is built to be finished before it turns watery.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。甘さは全てジュースとシュナップスから。ブレーキは氷の溶けだけ。水っぽくなる前に飲み切る設計の一杯",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "singapore-sling": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Eight ingredients and the largest pour is juice — the shake’s chill keeps the pineapple bright instead of cooked-tasting.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。材料8つ、最大の分量はジュース。シェイクの冷たさがパイナップルを煮えた味ではなく鮮やかに保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tequila-sunrise": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The grenadine must never be stirred in — and the melting ice slowly thins the juice around it, so the sunrise gradient softens as you drink.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。グレナデンは決して混ぜない。周りのジュースは氷の溶けで少しずつ薄まり、日の出の階調は飲むにつれて柔らかくなる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "lemon-drop-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. A sour in miniature served frost-cold — with nothing to lengthen it, the shake’s chill is the only softener between lemon and triple sec.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。ミニチュアのサワーを霜が付くほど冷やして出す。伸ばすものがない分、レモンとトリプルセックの間を和らげるのはシェイクの冷たさだけ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "vesper": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Fleming specified the shake, and the canon kept it — the extra dilution and aeration thin the gin’s botanicals exactly as the text ordered.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。フレミングがシェイクを指定し、正典が残した。多めの加水と空気がジンのボタニカルを薄める、本文どおりの仕上がり",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "zombie": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. 170 grams of cracked ice, flash-blended — the ice is measured by weight because in a drink this strong, the melt is a structural ingredient.",
+    "ja": "ブレンダーの中では、氷は道具であることをやめて材料になる。その量はレシピの一部。クラックドアイス170グラムをフラッシュブレンド。氷は重さで計る。これだけ強い一杯では、溶けが構造材料だから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bees-knees": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Honey will not dissolve once the drink is iced — it is dissolved into the citrus first, so the shake’s cold locks sweetness in evenly instead of leaving it at the bottom.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。蜂蜜は氷で冷えた後では溶けない。先に柑橘へ溶かすから、シェイクの冷たさが甘さを底ではなく全体に均一に固定する",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "A Prohibition native: gin, lemon and honey, built to make rough bathtub gin drinkable — honey coats and lemon cuts where sugar syrup alone could not hide the spirit’s edges. The name is period slang for “the best”, which is exactly the joke: the best available gin needed this much help.",
+    "ja": "禁酒法生まれの一杯。ジン、レモン、蜂蜜。粗悪なバスタブジンを飲めるものにする設計で、砂糖シロップだけでは隠せないスピリッツの角を、蜂蜜が包みレモンが切る。名前は当時の俗語で「最高」。入手できる最良のジンがこれだけの助けを要した、というのが時代の冗談である。",
+    "src": "General"
+   }
+  },
+  "bramble": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. The crushed ice is a slow filter: the blackberry liqueur bleeds down through it over minutes, so the drink is served still mixing itself.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。クラッシュドアイスは遅いフィルター。ブラックベリーのリキュールが数分かけて滲み落ち、一杯は混ざり途中の姿で提供される",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "canchanchara": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. The honey coats the glass before the ice arrives, and the crushed ice’s fast melt pulls that coating up through the drink as you stir.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。蜂蜜は氷より先にグラスを塗る。クラッシュドアイスの速い溶けが、その膜をステアと共に一杯全体へ引き上げる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "chartreuse-swizzle": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Swizzling over pebble ice aerates and frosts at once — the technique’s product is dilution itself, chilling a full 45 ml of liqueur into something drinkable neat-strength.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。ペブルアイスでのスウィズルは空気と霜を同時に作る。技法の産物は加水そのもの。リキュール45mlをストレートの強さのまま飲める冷たさにする",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "dark-n-stormy": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The rum floats, so the ice chills the ginger beer first — the dark layer stays strong until the drinker’s own tilt mixes what the melt has loosened.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。ラムはフロートする。氷が冷やすのはまずジンジャービアで、暗い層は飲む人の傾けが混ぜるまで濃いままに保たれる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "dons-special-daiquiri": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Flash-blended in a milkshake mixer — a few seconds of machine work with crushed ice gives aeration a shaker cannot, and the dilution is over before it starts.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。ミルクシェイクミキサーでフラッシュブレンド。クラッシュドアイスと数秒の機械攪拌がシェイカーにない空気を含ませ、加水は始まる前に終わる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "espresso-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Fresh hot espresso goes into a shaker full of ice — the temperature crash is violent, and that shock is part of what builds the crema.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。淹れたての熱いエスプレッソが氷で満ちたシェイカーへ入る。温度の急落は激しく、その衝撃自体がクレマ作りを助ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "fernandito": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Fernet at base-spirit volume over ice — the cola is unmeasured, so the melt and the pour together set a ratio that belongs to the drinker.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。ベーススピリッツの量のフェルネットを氷の上に。コーラは計量されない。比率は溶けと注ぎが決め、飲み手のものになる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "french-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. 15 ml of pineapple is there for foam, not volume — the shake whips it, and the deep chill keeps the froth standing.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。パイナップル15mlは量ではなく泡のため。シェイクがそれを泡立て、深い冷却が泡を立たせ続ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "gin-basil-smash": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Ten basil leaves are bruised and chilled in the same motion — the shake extracts the leaf while the ice keeps its green from turning cooked.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。バジル10枚は潰すと冷やすが同じ動作の中で起きる。シェイクが葉を引き出し、氷がその緑を煮えた色にしない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "grand-margarita": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Grand Marnier’s cognac weight needs the rocks serve: the glass ice keeps opening the orange liqueur long after the shake has finished.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。グランマルニエのコニャックの重さにはロックの提供が要る。グラスの氷が、シェイクの終わった後もオレンジリキュールを長く開き続ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "iba-tiki": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Two rums and pebble ice — the fast melt is tiki’s house style: the drink starts intense and deliberately loosens over crushed ice.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。ラム2種とペブルアイス。速い溶けはティキの家の作法。一杯は濃く始まり、クラッシュドアイスの上で意図的に緩んでいく",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "illegal": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. 15 ml of overproof rum raises the heat behind the mezcal — the shake’s full dilution is what makes that extra proof drinkable rather than hot.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。オーバープルーフラム15mlがメスカルの後ろで熱を上げる。その度数を熱くではなく飲めるものにするのは、シェイクの十分な加水",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "jungle-bird": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken, then strained over fresh ice — the first ice is spent on chill and Campari-taming, the second keeps the pineapple bitter-sweet for the whole glass.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。シェイクして新しい氷へ濾す。最初の氷は冷却とカンパリを馴らすために使い切り、2番目がグラス全体のパイナップルの甘苦さを保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "missionarys-downfall": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Mint and pineapple are blended in, not strained out — the crushed ice becomes the body the solids are suspended in.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。ミントとパイナップルは濾し出さずブレンドして残す。クラッシュドアイスは、固形物が浮かぶ体そのものになる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "naked-and-famous": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Every corner of the Last Word frame is swapped, but the shake is not — equal strong pours still need the same cold water to hold their tension.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。ラストワードの全ての角が入れ替わっても、シェイクは替わらない。同量の強い注ぎには、緊張を保つ同じ冷たい水が要る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "new-york-sour": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. The wine float rests on foam, and the foam rests on a shaken sour served over ice — the glass ice keeps the base cold while the wine stays a separate first sip.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。ワインのフロートは泡の上に休み、泡は氷の上に注がれたシェイクのサワーの上に休む。グラスの氷が土台を冷やし、ワインは別の一口目であり続ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "old-cuban": {
+   "ice": {
+    "en": "The ice contact here is kept gentle on purpose — enough to chill, never enough to beat the wine’s gas out of it. The sparkling wine is added after the shake, in the glass — 60 ml of it, the largest pour, meets a base already fully chilled so its gas survives.",
+    "ja": "ここでの氷との接触は意図的に静か。冷やすには十分で、ワインのガスを叩き出すほどではない。スパークリングワインはシェイクの後、グラスで加える。最大の60mlが、既に十分冷えた土台と出会うからガスが生き残る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "paloma": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The grapefruit soda carries acid and bitterness, and the ice carries the temperature — a long glass where the melt slowly stretches soda that starts sharp.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。酸と苦味はグレープフルーツソーダが担い、温度は氷が担う。鋭く始まったソーダを溶けがゆっくり伸ばす長いグラス",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "paper-plane": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Two amari at equal strength with bourbon — the shake’s dilution is the mediator that lets lemon hold three assertive pours together.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。バーボンと同量のアマーロ2種。レモンが主張の強い3つの注ぎをまとめられるのは、シェイクの加水が仲介するから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "penicillin": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. The Islay float is never shaken in — it stays on the surface of a sour served over ice, so the smoke arrives on the nose while the glass ice keeps the ginger cold below.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。アイラのフロートは決して混ぜない。氷の上に注がれたサワーの表面に留まり、煙は鼻へ届き、グラスの氷が生姜を下で冷やし続ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pisco-punch": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The cloves are infused into the syrup, then double-strained out — the shake’s chill carries a spice that never physically reaches the glass.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。クローブはシロップに抽出し、ダブルストレインで取り除く。シェイクの冷たさが、グラスに決して届かないスパイスを運ぶ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "porn-star-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The Champagne is served beside, not in — because the shaken base is already at full chill and dilution, and the side pour is a reset, not an ingredient.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。シャンパンは中ではなく傍らに。シェイクされた土台は既に冷却と加水が完成しており、別添えは材料ではなく口直し",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "russian-spring-punch": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken first, then lengthened with sparkling wine over ice — three temperature stages: tin, glass, and the wine’s own chill.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。まずシェイクし、氷の上でスパークリングワインで伸ばす。温度は3段階。缶、グラス、そしてワイン自体の冷たさ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sherry-cobbler": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. The 19th century’s frozen refresher: sherry over crushed ice with fruit, drunk through a straw — the ice is not garnish, it is the serve itself.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。19世紀の冷たい清涼飲料。シェリーをクラッシュドアイスに注ぎ、果実とストローで飲む。氷は飾りではなく提供そのもの",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "south-side": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Double-strained after a hard shake — the mint is extracted by ice-cold agitation, so it tastes green and fresh rather than stewed.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。ハードシェイクの後にダブルストレイン。ミントは氷温の攪拌で抽出されるから、煮えた味ではなく緑の新鮮さになる",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "The origins are genuinely disputed, and both stories are Prohibition stories. One credits Chicago’s South Side gangs — the mint and citrus said to make their rough gin drinkable, a tale attached to Al Capone’s territory and best read as legend. The other credits New York’s 21 Club, a former speakeasy. What is documented is the shape of the era in the glass: gin, citrus, mint — a camouflage build.",
+    "ja": "起源は本当に割れている。そしてどちらの話も禁酒法の話である。一方はシカゴ南部のギャング説。ミントと柑橘は粗いジンを飲めるものにするためで、カポネの縄張りに結びつけられたこの話は伝説として読むのが正しい。もう一方は、元スピークイージーのニューヨーク 21 Club 説。記録として確かなのは、グラスの中の時代の形、ジンと柑橘とミントというカモフラージュの構造である。",
+    "src": "General"
+   }
+  },
+  "spicy-fifty": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Fresh chili’s heat is temperature-sensitive: at full shake chill the capsaicin reads as warmth at the finish, not a burn at the front.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。生の唐辛子の辛さは温度に敏感。シェイクの冷却が届けば、カプサイシンは前での灼けではなく余韻の温かさとして読める",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "spritz": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. 3:2:1 in a wine glass full of ice — the cubes are structural: they hold the wine’s temperature and gas while the soda’s splash sets the final dilution.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。氷で満ちたワイングラスに3:2:1。氷は構造材で、ワインの温度とガスを保ち、ソーダのひと垂らしが最後の加水を決める",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "suffering-bastard": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken, then poured unstrained with the ginger beer — the spent shake ice becomes the glass ice, so dilution continues from exactly where the tin left it.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。シェイクして濾さずジンジャービアと注ぐ。シェイクの氷がそのままグラスの氷になり、加水は缶が止めた場所から続く",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "three-dots-and-a-dash": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. 12 ounces of crushed ice, flash-blended — in tiki, the ice is measured like a spirit because it decides the drink’s final strength.",
+    "ja": "ブレンダーの中では、氷は道具であることをやめて材料になる。その量はレシピの一部。クラッシュドアイス12オンスをフラッシュブレンド。ティキでは氷もスピリッツのように計る。最終的な強さを決めるのが氷だから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tipperary": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Green Chartreuse at seasoning volume inside a stirred frame — the stir’s chill keeps the herbal note folded into the whiskey instead of on top of it.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ステアの骨格の中で調味料の量のグリーンシャルトリューズ。ステアの冷たさがハーブの音をウイスキーの上ではなく中へ畳む",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tommys-margarita": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Agave nectar instead of orange liqueur, served on the rocks — the glass ice slowly stretches a two-note drink, so it is built concentrated.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。オレンジリキュールの代わりにアガベネクター、ロックで提供。グラスの氷が2つの音の一杯をゆっくり伸ばす。だから濃く組み立てる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "trinidad-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The base is bitters — 45 ml of Angostura can only be drunk because the shake’s cold water opens it; warm, it would be a dare, not a drink.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。ベースはビターズそのもの。アンゴスチュラ45mlが飲めるのは、シェイクの冷たい水がそれを開くから。温ければ挑戦であって一杯ではない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "ve-n-to": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Grappa, honey and chamomile shaken and served in a small tumbler over ice — the melt keeps softening a drink built on floral sweetness.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。グラッパ、蜂蜜、カモミールをシェイクして氷の小タンブラーへ。溶けが花の甘さの一杯を和らげ続ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "army-and-navy": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Orgeat in place of sugar makes a richer sour — the shake’s dilution is what keeps almond from turning the gin creamy.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。砂糖の代わりのオルジェットで豊かなサワーに。アーモンドがジンをクリーミーにしないのは、シェイクの加水が効いているから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "el-presidente": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Havana’s rum Manhattan is stirred, not shaken — the silky stir keeps rum and vermouth clear and lets the curaçao stay a whisper.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ハバナのラム・マンハッタンはシェイクではなくステア。絹のようなステアがラムとベルモットを澄ませ、キュラソーを囁きに留める",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "Havana in the dry years: American bartender Eddie Woelke is credited with refining this rum-and-vermouth serve at the Sevilla-Biltmore for the Americans who had come to Cuba precisely because drinking was legal there. First printed in Bar La Florida Cocktails (1935), just after Repeal — a souvenir of the years when Havana was America’s bar.",
+    "ja": "乾いた時代のハバナ。米人バーテンダー Eddie Woelke が、飲酒が合法だからこそキューバへ来た米国人客のために、Sevilla-Biltmore でこのラムとベルモットの一杯を洗練させたとされる。初印刷は禁酒法明け直後の『Bar La Florida Cocktails』（1935年）。ハバナが米国のバーだった時代の土産。",
+    "src": "General"
+   }
+  },
+  "oaxaca-old-fashioned": {
+   "ice": {
+    "en": "Stirred first, then handed to a slower cube: the dilution is set in the mixing glass, and afterwards continues only at the cube’s pace. Stirred down, then strained over a large cube — the big ice is specified because its slow melt protects the mezcal’s whisper of smoke for the whole serve.",
+    "ja": "まずステアし、それから遅いキューブへ引き渡す。加水はミキシンググラスで決まり、その後はキューブの速度でだけ続く。ステアして大きなキューブの上へ濾す。大きな氷の指定は、遅い溶けがメスカルの煙の囁きを提供の間ずっと守るから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "gold-rush": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. A honey whiskey sour strained over a large cube — the cube is the modern classic’s signature: chill without a fast fade.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。蜂蜜のウイスキーサワーを大きなキューブへ濾す。そのキューブがモダンクラシックの署名。速く薄まらない冷たさ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "breakfast-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The marmalade is stirred to dissolve before the ice and shake — jam will not melt into a cold drink, so the order of operations is the recipe.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。マーマレードは氷とシェイクの前にステアして溶かす。ジャムは冷たい一杯の中では溶けない。手順の順序こそがレシピ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "red-hook": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. A Manhattan cousin built to be stirred to full chill — Punt e Mes’ bitterness needs the cold to sit inside the rye rather than on top.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。マンハッタンの従兄弟は十分な冷却までステアする設計。プント・エ・メスの苦味は、ライの上ではなく中へ座るために冷たさが要る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "industry-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Equal parts Fernet and Chartreuse, shaken — two liqueurs that would be a dare neat become a drink only through the shake’s cold water.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。フェルネットとシャルトリューズの同量をシェイク。ストレートでは挑戦になる2つのリキュールが一杯になるのは、シェイクの冷たい水を通してだけ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "kingston-negroni": {
+   "ice": {
+    "en": "Stirred first, then handed to a slower cube: the dilution is set in the mixing glass, and afterwards continues only at the cube’s pace. Stirred and served over a large cube — high-ester Jamaican rum is loud, and the slow cube lets it speak at length without shouting.",
+    "ja": "まずステアし、それから遅いキューブへ引き渡す。加水はミキシンググラスで決まり、その後はキューブの速度でだけ続く。ステアして大きなキューブの上へ。高エステルのジャマイカンラムは声が大きい。遅いキューブが、叫ばずに長く語らせる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "division-bell": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Mezcal and Aperol in a sour frame — the shake’s chill is what keeps the smoke aromatic instead of ashy at the finish.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。サワーの骨格にメスカルとアペロール。余韻の煙を灰ではなく香りに留めるのはシェイクの冷たさ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "amaretto-sour": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Dry shake first for the foam, then a wet shake for chill — two shakes with opposite jobs, and the rocks serve keeps the silk cold.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。まず泡のためのドライシェイク、次に冷却のためのウェットシェイク。反対の仕事をする2回のシェイク。ロックの提供が絹の冷たさを保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "toronto": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Rye and Fernet stirred to a coupe — Fernet’s menthol bitterness only integrates at stir temperature, never at room temperature.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ライとフェルネットをステアしてクープへ。フェルネットのメントールの苦味が溶け合うのはステアの温度だけで、室温では決してない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bijou": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. The “jewel” is stirred for clarity — gin, vermouth and Chartreuse should read as one polished stone, and only a stir keeps it clear.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。「宝石」は透明度のためにステアする。ジン、ベルモット、シャルトリューズが磨かれた1つの石として読めるのは、ステアだけが澄ませられるから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rob-roy": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. The Manhattan frame in Scotch — the stir’s measured water is what lets Scotch’s smoke sit inside vermouth’s sweetness.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。スコッチによるマンハッタンの骨格。スコッチの煙がベルモットの甘さの中に座れるのは、ステアの計られた水のおかげ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bobby-burns": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Bénédictine’s honeyed herbs are a seasoning here — the stir keeps them folded under the Scotch instead of floating sweet on top.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ベネディクティンの蜂蜜とハーブはここでは調味料。ステアがそれをスコッチの下へ畳み、甘さが上に浮かない",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bamboo": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. A low-proof drink of sherry and vermouth lives on its chill — warm, there is not enough alcohol to carry it, so the stir is its structure.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。シェリーとベルモットの低度数の一杯は冷たさで生きる。温ければ運ぶアルコールが足りない。ステアがその構造",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "adonis": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Sherry, sweet vermouth and orange bitters — a Broadway apéritif whose delicacy is entirely temperature-dependent.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。シェリー、スイートベルモット、オレンジビターズ。ブロードウェイのアペリティフの繊細さは全面的に温度次第",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "painkiller": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Shaken hard, then poured over crushed ice — the second ice charge keeps a rich coconut drink cold while its fast melt trims the richness sip by sip.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。強くシェイクしてクラッシュドアイスへ注ぐ。2回目の氷が濃いココナッツの一杯を冷やし続け、速い溶けが一口ごとに濃さを整える",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "saturn": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. A gin tiki blended smooth with a cup of crushed ice — the ice turns a sour into something with the texture of a slush and the chill to match.",
+    "ja": "ブレンダーの中では、氷は道具であることをやめて材料になる。その量はレシピの一部。ジン・ティキをクラッシュドアイス1カップと滑らかにブレンド。氷がサワーをスラッシュの質感とそれに合う冷たさへ変える",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "jet-pilot": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Three rums shaken with crushed ice and a few large cubes together — the mixed ice is the throttle: fast chill from the crush, stamina from the cubes.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。ラム3種をクラッシュドアイスと大きなキューブ数個で一緒にシェイク。混ぜた氷がスロットル。速い冷却はクラッシュから、持続はキューブから",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "navy-grog": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. The ice cone is garnish and dilution plan in one — pre-formed around the straw, it melts at a planned rate through the whole serve.",
+    "ja": "クラッシュドアイスはキューブの2〜3倍の表面積を持ち、速く冷え、速く薄まる。その速さこそがこの形の意味の全て。アイスコーンはガーニッシュであり加水計画。ストローの周りに予め成形され、提供の間ずっと計画された速度で溶ける",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "blue-hawaiian": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. Blended with a scoop of crushed ice — the coconut cream needs the machine to emulsify, and the blue has to arrive frozen-bright.",
+    "ja": "ブレンダーの中では、氷は道具であることをやめて材料になる。その量はレシピの一部。クラッシュドアイス1すくいとブレンド。ココナッツクリームの乳化には機械が要り、青は凍るほど鮮やかに届く必要がある",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "caesar": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Canada’s clam-and-tomato build is stirred well over a full glass of ice — the melt thins Clamato to drinking consistency and spreads the spice.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。カナダのクラムとトマトのビルドは、氷で満ちたグラスでよくステアする。溶けがクラマトを飲める濃度に薄め、スパイスを広げる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "carajillo": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Cooled espresso shaken with Licor 43 until frothy, then strained over ice — hot coffee and cold shake meet, and the glass ice holds the result.",
+    "ja": "ここでは氷が2回分、2つの仕事をする。缶の中で使い切る分と、グラスで働き続ける分。冷ましたエスプレッソをリコール43と泡立つまでシェイクし、氷へ濾す。熱いコーヒーと冷たいシェイクが出会い、グラスの氷が結果を保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "michelada": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Beer built like a Bloody Mary over a half glass of ice — the melt is welcome here: it stretches the beer and softens the Tajín heat as it goes.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。氷半分のグラスにブラッディ・マリーのように組み立てるビール。ここでは溶けは歓迎される。ビールを伸ばし、タヒンの辛さを進むにつれて和らげる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pimms-cup": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The fruit and cucumber go in the glass, not on it — they infuse the drink as the ice melts, so a Pimm’s Cup is flavoured by its own dilution.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。果実とキュウリはグラスの上ではなく中へ。氷が溶けるにつれて一杯に染み出す。ピムズ・カップは自分の加水で風味付けされる",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tinto-de-verano": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Red wine and soda over a half glass of ice — Spain’s everyday serve assumes the melt: it is mixed to be drunk slowly in the heat.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。赤ワインとソーダを氷半分のグラスへ。スペインの日常の一杯は溶けを前提にする。暑さの中でゆっくり飲むために混ぜられている",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "chilcano": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Pisco and ginger ale at highball length — the ice is the third ingredient, keeping the bitters and lime bright over a long glass.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。ピスコとジンジャーエールをハイボールの長さで。氷は第3の材料で、長いグラスの間ビターズとライムを鮮やかに保つ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mizuwari": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Whisky stirred cold with ice first, then lengthened with water — the ice does the chilling, the water does the opening, in that order.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。まず氷でウイスキーを冷やしてステアし、それから水で伸ばす。氷が冷却を、水が開くことを担う。その順序で",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "saketini": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Vodka and sake stirred silky — sake’s delicacy would be bruised by a shake, so the stir’s gentle chill is the whole technique.",
+    "ja": "ステアは意図的に非効率なシェイク。遅く、薄まらない。30秒ほどでおよそ−3℃に届き、その抑制こそが質感になる。ウォッカと酒を絹のようにステア。酒の繊細さはシェイクで傷つく。静かな冷却こそが技法の全て",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "matcha-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. The matcha rim is dry and bitter-green — the shake’s chill is what makes the sweet white-cacao base meet it cleanly.",
+    "ja": "シェイクは氷が全速で働く姿。およそ12〜15秒で−6℃前後に頭打ちし、ステアでは届かない冷たさと加水に至る。その先に増えるのは質感だけ。抹茶の縁は乾いて苦い緑。白カカオの甘い土台がそれと清く出会えるのは、シェイクの冷たさあってこそ",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "shirley-temple": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. The original mocktail is built over a half glass of ice — with no alcohol to carry it, temperature and melt do all the work of making grenadine and ginger ale a drink.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。元祖モクテルは氷半分のグラスにビルド。運ぶアルコールがない分、グレナデンとジンジャーエールを一杯にする仕事は温度と溶けが全て担う",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "seedlip-garden-tonic": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built like a G&T over ice — the distilled botanicals need the same cold and slow melt as gin to read as a serve rather than a soft drink.",
+    "ja": "提供する氷の上に組み立てる一杯は、加水が終わることがない。溶けはバーテンダーの時計ではなく、飲む人の時計で進む。ジントニックのように氷の上にビルド。蒸留ボタニカルがソフトドリンクではなく一杯として読めるには、ジンと同じ冷たさと遅い溶けが要る",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "hugo-spritz": {
+   "ice": {
+    "en": "A wine glass filled to the top with cubes is a cold reservoir: the drink sits near 0°C and dilutes slowly, and the large cold surface keeps CO2 dissolved longer — a half-empty glass of ice would warm and flatten the spritz in minutes.",
+    "ja": "キューブで満たしたワイングラスは冷たさの貯水池。飲み物は0℃近くに保たれ加水はゆっくり進み、冷えた表面積の大きさがCO2を長く溶かし続ける。氷が半分では、数分で温まり泡も抜けてしまう。",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sarti-spritz": {
+   "ice": {
+    "en": "Built on its serving ice like every spritz: the first sips are the strongest, and the melt is part of the recipe's timing — the drink is designed to soften over twenty minutes, not to be rescued with fresh ice.",
+    "ja": "全てのスプリッツと同じく、提供する氷の上に組み立てる。最初の一口が最も強く、氷の溶けはレシピの時間設計の一部 — 20分かけて柔らかくなるよう作られており、氷を足して救う飲み物ではない。",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "matchatini": {
+   "ice": {
+    "en": "Shaken and strained up, its cold is prepaid in the tin: the shake's 12–15 seconds of full-speed ice bring it near −6°C, and the fine strain keeps the matcha suspension smooth rather than icy.",
+    "ja": "シェイクして濾して出す一杯の冷たさは、ティンの中で前払いされる。12〜15秒の全速シェイクで−6℃近くまで冷え、ファインストレインが抹茶の懸濁を氷の粒でなく滑らかさとして残す。",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "phony-negroni": {
+   "ice": {
+    "en": "Served over fresh cubes, not the bottle's chill alone: the ice holds the drink near 0°C and its slow melt opens the botanicals the way a stirred Negroni's dilution does — a warm Phony reads as soda, a cold one reads as a cocktail.",
+    "ja": "ボトルの冷たさだけでなく、新しいキューブの上に注ぐ。氷が0℃近くに保ち、そのゆっくりした溶けが、ステアしたネグローニの加水のようにボタニカルを開く — 温いフォーニーはソーダに、冷えたフォーニーはカクテルに読める。",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pickle-margarita": {
+   "ice": {
+    "en": "Shaken, then poured over fresh cubes: the serving ice is never the shaking ice, so the brine's salt reads clean instead of diluted-flat, and the cubes keep the savoury finish cold to the last sip.",
+    "ja": "シェイクした後、新しいキューブに注ぐ。提供の氷はシェイクの氷とは別 — 漬け汁の塩が薄く平らにならず澄んで読み取れ、最後の一口まで塩味の余韻が冷たく保たれる。",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "frozen-espresso-martini": {
+   "ice": {
+    "en": "Here ice is not a tool but an ingredient — roughly a cup of it stays in the glass. Freezing the espresso itself into cubes is the strict version: the melt then adds coffee instead of water, and the drink's balance survives its own thaw.",
+    "ja": "ここでは氷は道具でなく材料 — 約1カップがグラスに残る。厳密な版はエスプレッソ自体をキューブに凍らせること。溶けても水でなくコーヒーが増え、飲み物のバランスは自らの解凍に耐える。",
+    "src": "Crowded Kitchen — Frozen Espresso Martini"
+   }
+  }
+ },
+ "vars": {
+  "alexander::gin-alexander": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Gin replaces the cognac — the original Alexander before brandy took over.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "alexander::coffee-alexander": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Coffee liqueur replaces the crème de cacao for a drier coffee finish.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "americano::milano-torino": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: No soda at all — just Campari from Milan and sweet vermouth from Turin, the Americano's own parent.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "aviation::blue-moon": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Drops the maraschino and lets crème de violette carry the drink — violet-forward and paler.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "boulevardier::old-pal": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Rye and dry vermouth replace bourbon and sweet vermouth — the Boulevardier's drier sibling.",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "A Paris drink of the dry years, Boulevardier’s rye-and-dry-vermouth sibling — the “old pal” of the name is said to have been a regular at MacElhone’s bar, a sportswriter who asked for his drink this way. Exile bars ran on regulars like him: Americans with nowhere legal to drink at home.",
+    "ja": "乾いた時代のパリの一杯で、Boulevardier のライとドライベルモットによる兄弟分。名前の「old pal（旧友）」は MacElhone のバーの常連、こう作るよう頼んだスポーツ記者だったとされる。亡命先のバーは、彼のような常連で回っていた。本国では合法に飲む場所のない米国人たちである。",
+    "src": "General"
+   }
+  },
+  "brandy-crusta::gin-crusta": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Gin replaces the brandy in Jerry Thomas's crusta template, keeping the sugared rim and long peel.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "clover-club::clover-leaf": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Fresh mint is shaken in and used as garnish — the Clover Club with a green lift.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "daiquiri::banana-daiquiri": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. Blended with ice, so the ice itself becomes the drink’s texture. What changes here: Banana liqueur and fresh banana fruit round out the rum and lime.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "dry-martini::dirty-martini": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Olive brine clouds the drink and adds salt — the Martini gone savoury.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "dry-martini::gibson": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Identical build, defined only by its garnish — a pickled cocktail onion instead of olive or twist.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "gin-fizz::silver-fizz": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Egg white is shaken in for a silky foam cap — one of the classic fizz colour variants.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "gin-fizz::sloe-gin-fizz": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Sloe gin replaces dry gin — berry-rich, lower in strength and ruby coloured.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "john-collins::tom-collins": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Old Tom gin replaces London dry — softer and lightly sweetened, the most famous Collins of all.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "john-collins::whiskey-collins": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Bourbon replaces the gin for a longer, rounder Collins (also ordered as a Colonel Collins).",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "last-word::final-ward": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Rye replaces gin and lemon replaces lime, keeping the equal-parts structure.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "last-word::ultima-palabra": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Mezcal replaces gin and an equal part of pineapple juice joins the four — 'Last Word' in Spanish.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "manhattan::black-manhattan": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Averna amaro replaces the sweet vermouth entirely — darker and more bitter.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "manhattan::brooklyn": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Dry vermouth replaces sweet, with maraschino and Amer Picon in place of the bitters.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "negroni::white-negroni": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Suze and Lillet Blanc replace Campari and sweet vermouth — paler and gentler.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "negroni::negroni-sbagliato": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Prosecco replaces the gin — the 'mistaken' Negroni, lighter and sparkling.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "old-fashioned::improved-whiskey-cocktail": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Dashes of maraschino and absinthe 'improve' the whiskey cocktail — Jerry Thomas's 19th-century upgrade.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "old-fashioned::brandy-old-fashioned": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Brandy replaces whiskey with muddled orange and cherry and a soda top — the Wisconsin supper-club standard.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rusty-nail::godfather": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Amaretto replaces Drambuie beside the Scotch — the other great two-ingredient Scotch after-dinner drink.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rusty-nail::rusty-bob": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Bourbon replaces the Scotch — the Rusty Nail with an American accent.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sazerac::rye-sazerac": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Rye whiskey replaces the cognac — the post-Civil War New Orleans standard noted in the IBA recipe itself.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sazerac::la-louisiane": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Sweet vermouth and Bénédictine join the rye, Peychaud's and absinthe — a Sazerac crossed with a Manhattan, served up.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "stinger::vodka-stinger": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Vodka replaces the cognac — cleaner and colder, the Stinger's 1970s disco-era form.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tuxedo::tuxedo-no-2": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: An absinthe rinse and a leaner vermouth measure sharpen the Tuxedo — the version most modern bars serve.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "vieux-carre::la-louisiane-vc": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Drops the cognac and Peychaud's-only build of the Vieux Carré for a rye-forward, up serve — New Orleans' other house classic.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "whiskey-sour::boston-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Egg white is shaken in for foam — a Whiskey Sour with a silky cap.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "white-lady::pink-lady": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Triple sec leaves; applejack, grenadine and egg white enter — the White Lady blushing pink.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bellini::rossini": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Strawberry purée replaces the white peach — the Bellini in red.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bellini::puccini": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Fresh mandarin juice replaces the peach purée.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bellini::tintoretto": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Pomegranate juice replaces the peach purée — drier and jewel-red.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "black-russian::white-russian": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Built over ice in the serving glass, so the melt keeps working on the drinker’s clock. What changes here: Fresh cream floated on top — the Black Russian, softened.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "black-russian::mudslide": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Irish cream joins the vodka and coffee liqueur, shaken into a dessert drink.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "black-russian::colorado-bulldog": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: A White Russian lengthened and fizzed with a cola top.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bloody-mary::red-snapper": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built over ice in the serving glass, so the melt keeps working on the drinker’s clock. What changes here: Gin replaces vodka — the Bloody Mary with botanicals.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bloody-mary::bloody-maria": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built over ice in the serving glass, so the melt keeps working on the drinker’s clock. What changes here: Tequila replaces vodka — the Bloody Mary, Mexican style.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "caipirinha::caipiroska": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Vodka replaces cachaça — cleaner and less rustic.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "caipirinha::caipirissima": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Rum replaces cachaça — a Caipirinha built like a rustic Daiquiri.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "corpse-reviver-2::corpse-reviver-1": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The Savoy's other reviver — a stirred, spirit-forward cognac and apple brandy drink instead of the shaken gin sour.",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "The No. 1 was fixed in print in the same place as its sibling — Craddock’s Savoy Cocktail Book of 1930, written in London by a bartender Prohibition had driven out of America. The reviver family belonged to the morning-after ritual of an era that drank in secret and worked in public.",
+    "ja": "No.1 も兄弟分と同じ場所で印刷に固定された。禁酒法に米国を追われたバーテンダー Craddock がロンドンで書いた1930年の Savoy の本である。リバイバーの一家は、密かに飲んで公然と働く時代の、翌朝の儀式に属していた。",
+    "src": "The Savoy Cocktail Book (1930)"
+   }
+  },
+  "corpse-reviver-2::corpse-reviver-blue": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Blue curaçao swaps in for Cointreau — the No. 2, turned vivid blue as a deliberate joke.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "cosmopolitan::white-cosmopolitan": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: White cranberry juice and elderflower liqueur replace the red cranberry and Cointreau — pale and floral.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "cosmopolitan::metropolitan": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Blackcurrant vodka replaces the citron vodka — the Cosmo's berry-dark sibling of the 1990s.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "french-75::french-76": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Vodka replaces gin in the Champagne-topped sour.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "french-75::french-95": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Bourbon replaces gin, served long over ice — the heaviest of the French artillery family.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "grasshopper::flying-grasshopper": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Vodka replaces the cream — a clear, stronger, emerald version of the Grasshopper.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "hemingway-special::papa-doble": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. Blended with ice, so the ice itself becomes the drink’s texture. What changes here: El Floridita's own serve — a double measure of rum, barely a whisper of maraschino, blended frozen as Hemingway drank it.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "long-island-iced-tea::long-beach-iced-tea": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Cranberry juice replaces the cola top — pinker and tarter than the Long Island.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "long-island-iced-tea::tokyo-tea": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Melon liqueur replaces the Cointreau and lemon-lime soda replaces the cola — the green Long Island.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "long-island-iced-tea::adios-motherfucker": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Blue curaçao replaces the Cointreau and lemon-lime soda replaces the cola — the electric-blue Long Island.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mai-tai::honi-honi": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: Bourbon replaces the rums in Trader Vic's own Mai Tai template — 'kiss kiss' in Hawaiian.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "margarita::cadillac-margarita": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Reposado tequila and Grand Marnier upgrade both halves of the Margarita — the 1980s top-shelf serve.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mint-julep::georgia-mint-julep": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: The pre-bourbon original — equal parts cognac and peach brandy over the mint, from Jerry Thomas's 1887 guide.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mojito::dirty-mojito": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: Gold rum and demerara sugar replace the white rum and white sugar — darker, richer, dirtier.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "mojito::royal-mojito": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: Champagne replaces the soda water — the Mojito topped with fizz instead.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "moscow-mule::kentucky-mule": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Bourbon replaces vodka — vanilla and oak against the ginger heat.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "moscow-mule::mexican-mule": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Tequila replaces vodka — agave earthiness under the ginger beer.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "moscow-mule::london-mule": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Gin replaces vodka — juniper and botanicals in the copper mug, also called a Gin-Gin Mule.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pina-colada::chi-chi": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. Blended with ice, so the ice itself becomes the drink’s texture. What changes here: Vodka replaces the rum — the Piña Colada with a cleaner finish, from the tiki-era Hawaiian resorts.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pisco-sour::maracuya-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Passion fruit joins the sour — Peru's most popular Pisco Sour variation, tropical and tart under the same foam.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sea-breeze::bay-breeze": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built over ice in the serving glass, so the melt keeps working on the drinker’s clock. What changes here: Pineapple juice replaces the grapefruit — the Sea Breeze gone tropical, also called a Hawaiian Sea Breeze.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sea-breeze::madras": {
+   "ice": {
+    "en": "Built on its serving ice, this drink is never finished being diluted — the melt runs on the drinker’s clock, not the bartender’s. Built over ice in the serving glass, so the melt keeps working on the drinker’s clock. What changes here: Orange juice replaces the grapefruit — the third sister of the vodka-cranberry family.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "sex-on-the-beach::woo-woo": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The Sex on the Beach with the orange juice dropped — just vodka, peach schnapps and cranberry.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "singapore-sling::straits-sling": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: The dry ancestor of the Singapore Sling — kirsch and lemon lengthened with soda, no pineapple, no grenadine.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tequila-sunrise::original-tequila-sunrise": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The 1930s Arizona Biltmore original — crème de cassis sunk through tequila, lime and soda, decades before orange juice and grenadine.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "vesper::green-vesper": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Absinthe replaces the Lillet Blanc — Bond's serve turned herbal and faintly green.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "dark-n-stormy::dark-n-stormy-diffords-recipe": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Adds fresh lime juice, rich sugar syrup and Angostura bitters to the two-ingredient IBA build, and shakes before topping with ginger beer.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "espresso-martini::salted-caramel-espresso-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Replaces the coffee liqueur and sugar syrup with salted caramel syrup, vanilla bitters and a pinch of saline solution.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "french-martini::very-french-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Swaps the vodka base for VSOP cognac, giving a deeper, caramelised pineapple character.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "gin-basil-smash::cucumber-basil-smash": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Muddles fresh cucumber in with the basil and serves the drink over ice in a rocks glass.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "jungle-bird::jungle-bird-original-1978": {
+   "ice": {
+    "en": "In the blender, ice stops being a tool and becomes an ingredient — its amount is part of the spec. Blended with ice, so the ice itself becomes the drink’s texture. What changes here: The original Kuala Lumpur Hilton serve: far more pineapple juice and no lime juice or sugar syrup.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "naked-and-famous::ultima-palabra": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Swaps the yellow Chartreuse for green Chartreuse and the Aperol for maraschino liqueur, keeping mezcal and lime in equal parts.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "new-york-sour::greenwich-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Uses rye whiskey and always includes egg white, dry-shaken for foam, with the red wine drizzled over the top.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "paper-plane::paper-plane-original-campari": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Sam Ross's original 2007 formula used Campari instead of Aperol, before he switched to the less bitter aperitivo.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "penicillin::phenoxy-penicillin": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Shakes the peated whisky into the drink instead of floating it, and adds ginger liqueur and a touch of Amaro Montenegro.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "porn-star-martini::smoky-pina-porn-star-martini": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Replaces the vanilla vodka with a smoky pineapple vodka, keeping the passion fruit and the champagne shot on the side.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "south-side::south-side-fizz": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: The original long form of the drink: split lemon and lime juice, served tall and topped with soda water.",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "The long version of the South Side, lengthened with soda — the serve attached to the Capone-era Chicago story, in which the fizz’s mint, citrus and bubbles made rough South Side gin presentable. That attachment is legend rather than document; the documented part is that gin fizzes were the speakeasy’s friend, stretching scarce, harsh spirit a long way.",
+    "ja": "South Side のロング版で、ソーダで伸ばした形。カポネ時代のシカゴの話に結びつけられた提供で、フィズのミントと柑橘と泡が南部の粗いジンを体裁の整うものにしたという。その結びつきは記録ではなく伝説。記録として言えるのは、ジン・フィズがスピークイージーの味方だったこと。乏しく粗いスピリッツを長く伸ばせたからである。",
+    "src": "General"
+   }
+  },
+  "south-side::southside-royale": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Tops the straight-up South Side with champagne instead of soda water.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "spritz::hugo-spritz": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Replaces the Aperol with elderflower liqueur and adds fresh mint leaves.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "spritz::campari-spritz": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Replaces the Aperol with the more bitter, higher-strength Campari, as noted in the IBA Spritz recipe itself.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "spritz::select-spritz": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The original Venetian serve, replacing Aperol with Select aperitivo and garnishing with a green olive.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "suffering-bastard::dying-bastard": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Joe Scialom's stronger second version, adding rum to the gin and brandy base.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "suffering-bastard::dead-bastard": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Scialom's strongest version, splitting the base four ways between cognac, gin, white rum and bourbon.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tommys-margarita::tommys-mezcal-margarita": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Replaces the tequila with mezcal for a smoky Tommy's, keeping the lime and agave syrup and no orange liqueur.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tommys-margarita::smoky-tommys-margarita": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: Splits the base between blanco tequila and a splash of mezcal rather than swapping the base outright.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "trinidad-sour::angostura-colada": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: Takes the Trinidad Sour's Angostura-as-base idea into a Piña Colada frame with pineapple, coconut and overproof rum.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "oaxaca-old-fashioned::oaxaca-old-fashioned-cocoa-bitters": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Built over ice in the serving glass, so the melt keeps working on the drinker’s clock. What changes here: Swaps the Angostura for cocoa bitters, the form now favoured by many bartenders and used in Difford's current recipe.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "breakfast-martini::english-marmalade": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Drops the triple sec, quadruples the marmalade and adds Campari, rich syrup and orange bitters for a bittersweet Hawksmoor take.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "red-hook::greenpoint": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Replaces the Punt e Mes and maraschino with sweet vermouth and Yellow Chartreuse, plus both bitters — the next of Milk & Honey's Brooklyn-neighbourhood Manhattans after the Red Hook.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "red-hook::cobble-hill": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: A summertime Brooklyn-family Manhattan: dry vermouth and Amaro Montenegro replace the Punt e Mes and maraschino, with muddled cucumber for freshness.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "amaretto-sour::classic-amaretto-sour": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: The pre-Morgenthaler classic: no bourbon backbone and no syrup, just amaretto, lemon, egg white and a dash of Angostura.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bijou::degroff-bijou": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: DeGroff's drier rebalance: gin rises to three parts against one part each of vermouth and Chartreuse, taming the original's sweetness.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bijou::equal-parts-bijou": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The original equal-parts build from Harry Johnson's Bartenders Manual — far richer and more Chartreuse-forward than the parent spec.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rob-roy::perfect-rob-roy": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Splits the vermouth equally between sweet and dry, giving a drier, more nuanced Rob Roy.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "rob-roy::dry-rob-roy": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Replaces the sweet vermouth entirely with dry vermouth for a leaner, crisper Rob Roy.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bobby-burns::embury-bobby-burns": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Embury's take swaps the Bénédictine for Scotch-based Drambuie and the bitters for Peychaud's, at a drier 2:1 ratio.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bamboo::diffords-perfect-bamboo": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Splits the vermouth three ways — dry, bianco and sweet at 15 ml each — against the fino, for a rounder 'perfect' build.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "bamboo::savoy-1930-bamboo": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Craddock's printed original: half sherry, a quarter French vermouth and a quarter Italian vermouth, with no bitters at all.",
+    "src": "Liquid Intelligence (2014)"
+   },
+   "pro": {
+    "en": "The Bamboo itself is older — Yokohama, 1890s — but this is the version Harry Craddock printed in The Savoy Cocktail Book (1930): a pre-Prohibition drink carried into the dry years’ standard reference by an exile, and preserved there until America could drink it again.",
+    "ja": "Bamboo 自体はもっと古く、1890年代の横浜。しかしこれは Harry Craddock が『The Savoy Cocktail Book』（1930年）に載せた形である。禁酒法前の一杯が、亡命したバーテンダーの手で乾いた時代の標準参考書へ運び込まれ、米国が再び飲めるようになるまで保存された。",
+    "src": "The Savoy Cocktail Book (1930)"
+   }
+  },
+  "adonis::bronze-adonis": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Builds the sherry up with a manzanilla top-up and swaps the sweet vermouth for amber ambrato vermouth, equal parts with the fino.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "painkiller::painkiller-no-3": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: The official numbered strength scale: the juices and coconut stay at the No. 2 ratio while the Pusser's rises to 3 ounces.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "painkiller::painkiller-no-4": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: The strongest official serve: 4 ounces of Pusser's against the same 4:1:1 juice, coconut and orange base.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "navy-grog::trader-vics-navy-grog": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: Vic's rival version drops the honey mix and soda, sweetening instead with demerara syrup and pimento dram for a spicier grog.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "navy-grog::ancient-mariner": {
+   "ice": {
+    "en": "Crushed ice carries two to three times the surface area of cubes, so it chills faster and dilutes faster — that speed is the whole point of the form. Served over crushed ice, whose fast melt is part of the serve’s design. What changes here: Beachbum Berry's own recreation of Trader Vic's Navy Grog, cut down to two rums with simple syrup and pimento dram.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "blue-hawaiian::blue-hawaii": {
+   "ice": {
+    "en": "The shake is ice at full speed: in roughly 12–15 seconds it plateaus near −6°C — colder and more diluted than stirring can reach — and everything after that is texture. Shaken with ice and strained up, its cold is prepaid in the tin and peaks in the first minutes. What changes here: Harry Yee's 1957 original that the Blue Hawaiian descends from: rum and vodka with sour mix, and no cream of coconut at all.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "caesar::caesar-sangrita": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Mott's Mexican-flavoured Caesar: tequila replaces the vodka and orange juice joins the Clamato for a bright sangrita-style build.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "michelada::michelada-cubana": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The dark, savoury style with no tomato or Clamato at all: the sauces alone — Worcestershire, Maggi, soy and hot sauce — season the beer.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pimms-cup::pimms-rangoon": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The ginger version: ginger ale takes over the whole top, replacing the lemonade for a darker, spicier cup.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "pimms-cup::pimms-royal-cup": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The celebratory build: Champagne replaces both soft drinks as the top, keeping the fruit and cucumber garnish.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "tinto-de-verano::blanco-de-verano": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The white-wine version (also called pitlingorri): a crisp Spanish white such as Verdejo or Albariño in place of the red, at the same equal-parts ratio.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "chilcano::chilcano-de-maracuya": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Peru's most popular fruit chilcano: passion fruit pulp joins the pisco and the lime is cut back to let its sharp tropical tang lead.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "saketini::saketini-no-3": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: Nobu Berkeley's numbered variant: umeshu plum sake deepens the sake and a measure of cranberry juice turns it salmon-pink.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "shirley-temple::dirty-shirley": {
+   "ice": {
+    "en": "Two charges of ice do two jobs here — one spent in the tin, one that keeps working in the glass. Shaken for chill, then served over ice, so a second, slower dilution runs in the glass. What changes here: The grown-up version: vodka and cherry liqueur are shaken with the grenadine and a touch of lemon before the ginger ale goes in.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  },
+  "shirley-temple::roy-rogers": {
+   "ice": {
+    "en": "Stirring is inefficient shaking on purpose: slower and less diluted, landing near −3°C after about half a minute — and that restraint is the texture. Stirred with ice and strained up — a silky, measured dilution with no ice left in the glass. What changes here: The Shirley Temple's cola counterpart, named for the singing cowboy: cola replaces the ginger ale over the same grenadine.",
+    "src": "Liquid Intelligence (2014)"
+   }
+  }
+ }
+}
