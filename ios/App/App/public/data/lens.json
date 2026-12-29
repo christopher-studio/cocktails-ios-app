@@ -1,0 +1,842 @@
+{
+ "alexander": {
+  "en": "Look at the garnish's job: with no citrus and no bitters anywhere in the build, the freshly ground nutmeg is the drink's only aromatic top note — the balance is struck between cacao's sweetness and that single spice.",
+  "ja": "ガーニッシュの仕事に注目。柑橘もビターズもない構成で、挽きたてのナツメグが唯一の香りのトップノートになる。カカオの甘さと、その一つのスパイスとの間でバランスが取られている。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "americano": {
+  "en": "Watch where the drink is made: everything happens in the serving glass — no shaker, no mixing glass. The splash of soda is the only dilution control, so the ice and the pour alone decide the drink's weight.",
+  "ja": "作る場所に注目。シェイカーもミキシンググラスも使わず、提供グラスの中で全てが完結する。加水の調整はソーダのひと垂らしだけなので、氷と注ぎ方だけで一杯の重さが決まる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "angel-face": {
+  "en": "Three pours, three fruit sources — juniper, apricot and apple — and no acid anywhere to sharpen them. The interest is how the Calvados' dryness keeps the two sweeter pours from reading as dessert.",
+  "ja": "3つの注ぎは3つの果実――ジュニパー、アプリコット、リンゴ――で、輪郭を締める酸がどこにもない。甘い2つがデザートに寄らないのは、カルヴァドスの辛さが効いているからで、そこが見どころ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "aviation": {
+  "en": "The violette is dosed at a single bar spoon — perfume, not flavour. Read the spec as a gin sour first: the colour and scent sit on top of a structure that would stand perfectly well without them.",
+  "ja": "バイオレットはバースプーン1杯だけ。味ではなく香りの量。まずジンサワーとしてレシピを読むとよく分かる――色と香りは、なくても成立する骨格の上に乗っている。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "between-the-sheets": {
+  "en": "Two base spirits share one sour frame, so neither rum nor cognac takes the lead. Set it against the Sidecar's single-spirit build: the interest is in the seam where the two spirits meet.",
+  "ja": "2つのベーススピリッツが1つのサワーの骨格を分け合い、ラムもコニャックも主役にならない。単一スピリッツのサイドカーと比べると、2つが接する継ぎ目こそが見どころ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "boulevardier": {
+  "en": "Unlike the Negroni it echoes, this one is stirred in a mixing glass before it meets the serving glass — it is diluted and chilled away from the ice it is served without. That extra dilution is what lets bourbon's sweetness sit level with the Campari.",
+  "ja": "原型のネグローニと違い、こちらは提供グラスの前にミキシンググラスでステアされる。氷なしのグラスへ注ぐ前の加水と冷却が、バーボンの甘さをカンパリと釣り合わせている。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "brandy-crusta": {
+  "en": "Read the garnish as procedure, not decoration: the rim is sugared and the peel curled around the inside before the drink is strained in. The glass is prepared like a vessel first, and the drink is finished inside it.",
+  "ja": "ガーニッシュは飾りではなく手順として読む。注ぐ前に縁を砂糖でまとい、ピールを内側に巻いておく。まずグラスを器として仕上げ、その中で一杯を完成させる作り。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "casino": {
+  "en": "An outlier in its family — a maraschino gin drink served on the rocks rather than up. The ice in the glass keeps diluting after the shake, so the last sip is deliberately weaker than the first.",
+  "ja": "仲間の中では異例の一杯。マラスキーノのジンカクテルなのに、アップではなくロックで出される。シェイク後もグラスの氷が溶け続けるので、最後の一口は最初より意図的に軽い。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "clover-club": {
+  "en": "The egg white is measured in drops, not a whole white — foam as a thin cap, not a meringue. Watch how the raspberry syrup must supply both the colour and most of the sweetness against a full 45 ml of gin.",
+  "ja": "卵白は1個分ではなく数滴。泡はメレンゲではなく薄い蓋として効く。ジン45mlに対して、色と甘さの大半をラズベリーシロップが担う点に注目。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "daiquiri": {
+  "en": "The technique hides in the method's order: the sugar is stirred to dissolve before any ice touches the drink. Undissolved sugar would sink and sweeten late; the spec sequences the build so the sweetness is uniform from the first sip.",
+  "ja": "技法は手順の順序に隠れている。氷を入れる前に砂糖を溶かし切る指定。溶け残れば底に沈んで後半だけ甘くなる――最初の一口から均一にするための組み立て順。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "dry-martini": {
+  "en": "With two ingredients, the only variables are ratio, temperature and dilution — the spec fixes the first at 6:1 and leaves the other two to the stir. The garnish, olive or lemon oil, is the last real decision left.",
+  "ja": "材料が2つだけなら、変数は比率・温度・加水しかない。比率は6:1と固定され、残り2つはステアに委ねられる。オリーブかレモンの油か、ガーニッシュが最後の実質的な判断になる。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "gin-fizz": {
+  "en": "Served without ice, so all of its cold and dilution must be banked during the shake — the glass holds nothing in reserve. The splash of soda at the end is aeration rather than length: the shortest serve in the fizz family.",
+  "ja": "氷なしで提供されるため、冷たさと加水は全てシェイクの間に蓄えるしかない。最後のソーダひと垂らしは伸ばすためではなく泡立てるため。フィズ一家で最も短い一杯。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "hanky-panky": {
+  "en": "Fernet is dosed at 7.5 ml against 90 ml of gin and vermouth — a seasoning, not a base. The lens is proportion: enough to darken the finish, never enough to name itself in the first sip.",
+  "ja": "フェルネットはジンとベルモット計90mlに対して7.5ml。ベースではなく調味料の量。余韻を暗くするのに十分で、最初の一口で名乗りはしない、その配分が見どころ。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "john-collins": {
+  "en": "The soda is a measured 60 ml, not a top-up — the length is part of the spec, not the bartender's mood. And it is built in the glass, so the drinker watches the dilution happen in real time.",
+  "ja": "ソーダは「満たす」ではなく60mlと計量されている。長さ自体がレシピの一部。しかもグラスの中で作るので、飲む人は加水が進む様子を目の前で見ることになる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "last-word": {
+  "en": "Four equal pours, but the lime is the only non-alcoholic one — the acid alone has to hold three liqueur-strength flavours in tension. If one corner dominates a pour, it is usually the Chartreuse.",
+  "ja": "4つ同量のうち、ノンアルコールはライムだけ。3つのリキュール級の味を、酸ひとつで緊張状態に保つ構造。どこか一角が勝つとしたら、大抵はシャルトリューズ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "manhattan": {
+  "en": "One dash of bitters seasons 70 ml of liquid — the smallest dose on the card doing structural work, tying the rye's spice to the vermouth's sweetness. Change the whiskey and the same frame reads completely differently.",
+  "ja": "ビターズ1ダッシュが70ml全体を調味する。カード上で最小の量が、ライのスパイスとベルモットの甘さを結ぶ構造的な仕事をしている。ウイスキーを替えれば同じ骨格でも読み味は一変する。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "martinez": {
+  "en": "Read it against the Dry Martini: here the vermouth leads at equal volume with the gin, and maraschino sweetens what the modern Martini leaves dry. The family resemblance lives in the method — stirred, up, citrus oil over the top.",
+  "ja": "ドライ・マティーニと並べて読む。こちらはベルモットがジンと同量で前に出て、現代のマティーニが乾かすところをマラスキーノが甘くする。親戚らしさはステアしてアップ、最後に柑橘の油という作法にある。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "mary-pickford": {
+  "en": "Pineapple is the base volume, not an accent — 45 ml against 45 ml of rum. The grenadine, at 5 ml, sits below most palates' flavour threshold: it is a colour dose for the foam, not a sweetener.",
+  "ja": "パイナップルは脇役ではなく土台の量。ラムと同量の45ml。グレナデン5mlは大抵の舌では味として届かない量で、甘味料ではなく泡を染める色の分量。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "monkey-gland": {
+  "en": "The absinthe is a full tablespoon — far past rinse territory. This is the rare classic where absinthe is a measured ingredient rather than a whisper, and the orange juice's sweetness is what keeps that anise load in balance.",
+  "ja": "アブサンは大さじ1杯。リンスの域をはるかに超えている。アブサンが「囁き」ではなく計量された材料になる珍しいクラシックで、そのアニスの量を受け止めるのがオレンジジュースの甘さ。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "negroni": {
+  "en": "Built in the glass it is drunk from — no strain, no second vessel — so dilution is set only by the ice in the glass and how long the drink sits. Equal parts make it the easiest spec to remember, and the hardest to hide a weak pour in.",
+  "ja": "飲むグラスの中で直接作る。濾す工程も第二の器もないので、加水はグラスの氷と置く時間だけで決まる。同量配合は最も覚えやすい反面、注ぎの弱さをごまかせない配合でもある。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "old-fashioned": {
+  "en": "The sugar cube is saturated with bitters and water and muddled first — the sweetener is built in the glass before the spirit arrives. Everything after that is dilution management: ice, a gentle stir, and knowing when to stop.",
+  "ja": "角砂糖にビターズと水を染み込ませて潰すところから始まる。スピリッツが来る前に甘味料をグラスの中で組み立てる。あとは氷と静かなステアで加水を管理し、止め時を知るだけ。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "paradise": {
+  "en": "The only citrus is orange — the mildest acid in the canon — so the gin's botanicals stay forward throughout. Apricot brandy at 20 ml is the middle voice between the gin and the juice.",
+  "ja": "柑橘はオレンジだけ。正典の中で最も穏やかな酸なので、ジンのボタニカルが最後まで前に出る。アプリコットブランデー20mlは、ジンとジュースの間を取り持つ中間の声。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "planters-punch": {
+  "en": "The spec leaves dilution explicitly open — 'up to taste', by water, ice or fresh juices. That looseness is the punch format itself: the card fixes the sour-to-sweet ratio and hands the strength to the maker.",
+  "ja": "加水は「好みで」と明示的に開かれている。水でも氷でもジュースでもよい。その緩さこそパンチの形式で、カードは酸と甘さの比だけを固定し、強さは作り手に渡している。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "porto-flip": {
+  "en": "The yolk is the texture — 10 ml against 60 ml of wine and brandy, shaken into the drink's body rather than floated on it. A flip is defined by that egg emulsion, not by whichever spirits happen to carry it.",
+  "ja": "卵黄が質感そのもの。ワインとブランデー計60mlに対し10mlを、浮かべるのではなくシェイクして体に溶かし込む。フリップをフリップたらしめるのはスピリッツの選択ではなく、この卵の乳化。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "ramos-fizz": {
+  "en": "The method is a relay in two heats — two minutes shaken with ice, one minute dry — and the soda goes last, into the glass. With no ingredient list published on the IBA (International Bartenders Association) page, the choreography is the document: read the timing as the recipe.",
+  "ja": "作り方は2段のリレー。氷と2分、ドライで1分シェイクし、ソーダは最後にグラスへ。IBA（国際バーテンダー協会）ページに材料表がない以上、この振る舞い自体が文書であり、時間をレシピとして読む一杯。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "remember-the-maine": {
+  "en": "The absinthe is applied as a rinse and discarded — it never enters the mixing glass. Two vessels, two jobs: the coupe is seasoned while the drink is stirred elsewhere, and they meet only at the strain.",
+  "ja": "アブサンはリンスして捨てる。ミキシンググラスには入らない。クープを下味付けする間に別の器でステアし、2つの器が出会うのは濾す瞬間だけという分業構造。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "rusty-nail": {
+  "en": "Drambuie is itself Scotch-based, honeyed and spiced — so the second pour extends the first instead of contrasting it. The lens is the ratio: at 45:25 the liqueur sweetens without turning the whisky into a liqueur.",
+  "ja": "ドランブイ自体がスコッチを土台に蜂蜜とスパイスを利かせたもの。2つ目の注ぎは対比ではなく1つ目の延長。45:25という比率で、ウイスキーをリキュール化せずに甘くする点が見どころ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "sazerac": {
+  "en": "Two glasses are prepared in parallel — one rinsed and iced, one stirred — and the drink changes vessels at the last moment. The IBA (International Bartenders Association)'s own note records the recipe's pivot: after the Civil War, rye replaced the cognac that had become hard to obtain.",
+  "ja": "2つのグラスを並行して仕上げる。一方はリンスして氷で冷やし、一方はステア用。最後の瞬間に器を移る。IBA（国際バーテンダー協会）自身の注記が伝える転換――南北戦争後、入手難のコニャックにライが取って代わった。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "sidecar": {
+  "en": "The frame to memorise: 50:20:20 — spirit, orange liqueur, lemon. Nearly every later sour, the Margarita included, is this triangle with a different spirit placed at the top corner.",
+  "ja": "覚えるべき骨格は50:20:20。スピリッツ、オレンジリキュール、レモン。マルガリータを含め後のサワーの大半は、この三角形の頂点に別のスピリッツを置いたもの。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "stinger": {
+  "en": "Stirred and served up, with no ice left in the glass to soften it — a two-ingredient digestif whose only mellowing comes from the stir itself. The white, clear menthe is a visual choice in the spec: the cognac's colour stays untouched.",
+  "ja": "ステアしてアップで出し、和らげる氷はグラスに残らない。2材料の食後酒で、まろやかさはステアだけが作る。白い（透明な）ミントは見た目の指定で、コニャックの色を濁らせない。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "tuxedo": {
+  "en": "The doses shrink as the flavours sharpen: maraschino at half a bar spoon, absinthe at a quarter. Seasoning measured in fractions of a spoon — the spec assumes a hand that can pour smaller than a dash.",
+  "ja": "味が鋭いものほど量が減る。マラスキーノはバースプーン半分、アブサンは4分の1。スプーンの分数で測る調味で、ダッシュより小さく注げる手を前提にしたレシピ。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "vieux-carre": {
+  "en": "Rye and cognac share the base at 30 ml each, so neither spirit leads; the bar spoon of Bénédictine and the Peychaud's do the binding. A split-base stirred drink — the interest is in the seam.",
+  "ja": "ライとコニャックが30mlずつ土台を分け合い、どちらも主役にならない。結び役はバースプーン1杯のベネディクティンとペイショーズ。2分割ベースのステア系で、見どころは継ぎ目。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "whiskey-sour": {
+  "en": "The egg white is marked optional, and the method compensates — shake harder if you use it. So the spec quietly contains two drinks, a lean sour and a foamed one, separated by a few drops and a few extra seconds of shaking.",
+  "ja": "卵白は任意とされ、その代わりに「使うなら強く振れ」と作り方が補う。つまりこのレシピには、引き締まったサワーと泡のサワーという2杯が、数滴と数秒の差で同居している。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "white-lady": {
+  "en": "Gin replaces cognac in the Sidecar frame, and the proportions move with it — triple sec rises to 30 ml against 40 ml of gin. Swap the base spirit and the whole triangle rebalances; read the two cards side by side.",
+  "ja": "サイドカーの骨格でコニャックをジンに替えると、比率まで動く。トリプルセックはジン40mlに対し30mlに増える。ベースを替えれば三角形全体が組み直される好例で、2枚のカードを並べて読むと分かる。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "bellini": {
+  "en": "Two ingredients, and the method protects the bubbles: purée and Prosecco are stirred gently in a mixing glass rather than shaken or built, so the wine keeps its gas. At two-to-one wine to fruit, it stays a wine drink, not a smoothie.",
+  "ja": "材料は2つだけ。作り方は泡を守る――ピューレとプロセッコはシェイクもビルドもせず、ミキシンググラスで静かにステアしてガスを残す。ワイン対果実が2:1で、スムージーではなくワインの飲み物に留まる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "black-russian": {
+  "en": "The coffee liqueur is the only sweetener and the only flavour besides the vodka it modifies — a two-pour build where the 50:20 ratio is effectively the whole recipe. Its famous sibling adds cream; the interest here is the base without it.",
+  "ja": "コーヒーリキュールが唯一の甘味料であり、ウォッカ以外の唯一の味。2つの注ぎだけで、50:20の比率がほぼレシピの全て。有名な兄弟分はクリームを足すが、ここでの見どころは素の土台。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "bloody-mary": {
+  "en": "The seasoning line reads 'up to taste' — Tabasco, celery salt, pepper — the one place the canon formally hands seasoning to the maker. And it is stirred gently, never shaken: tomato juice froths and thins if beaten.",
+  "ja": "調味の行は「好みで」――タバスコ、セロリソルト、胡椒。正典の中で調味を作り手に正式に委ねる箇所。そしてシェイクではなく静かにステア。トマトジュースは叩くと泡立ち、薄くなる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "caipirinha": {
+  "en": "The lime goes in as wedges, peel and all, muddled with the sugar in the serving glass — the peel's oils are an ingredient, released by pressure rather than by juice alone. Cracked ice, not cubes, so dilution starts immediately.",
+  "ja": "ライムは皮ごとくし形で入り、提供グラスの中で砂糖と潰す。果汁だけでなく圧力で引き出す皮の油も材料。氷はキューブではなくクラックドアイスで、加水がすぐ始まる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "cardinale": {
+  "en": "Swap the Negroni's sweet vermouth for dry and the whole drink tightens; halve the Campari as well and two subtractions happen at once. Same gin, same family — read the two cards together to see what sweetness was doing.",
+  "ja": "ネグローニのスイートベルモットをドライに替えると全体が締まる。さらにカンパリも半量で、引き算が2つ同時に起きている。同じジン、同じ一家。2枚のカードを並べると甘さの仕事が見える。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "champagne-cocktail": {
+  "en": "The bitters are dosed onto the sugar cube, not into the liquid — the cube becomes a slow-release seasoning that sweetens and spices as it dissolves through the glass. The drink is designed to change from first sip to last.",
+  "ja": "ビターズは液体ではなく角砂糖に落とす。砂糖が溶けるにつれ甘さと香辛を少しずつ放つ徐放性の調味になる。最初の一口と最後の一口で味が変わるよう設計された一杯。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "corpse-reviver-2": {
+  "en": "Four equal parts and a single dash of absinthe — the smallest measure on the card perfumes all 120 ml. Craddock printed the family in the Savoy book as morning revivers; structurally it is a gin sour wearing three liqueurs at once.",
+  "ja": "4つ同量にアブサン1ダッシュ。カード最小の量が120ml全体に香る。クラドックはサヴォイの本でこの一家を朝の蘇生薬として載せた。構造としては、3つのリキュールを同時に着たジンサワー。",
+  "src": "The Savoy Cocktail Book (1930)",
+  "srcJa": "The Savoy Cocktail Book（1930）"
+ },
+ "cosmopolitan": {
+  "en": "Cranberry at 30 ml is the largest pour after the vodka — it is the drink's body, not its colouring. And the citron vodka pre-seasons the base with citrus before the lime is added, doubling down on the same note.",
+  "ja": "クランベリー30mlはウォッカに次ぐ量。色付けではなく一杯の体そのもの。さらにシトロンウォッカがライムより先に土台へ柑橘を仕込んでいて、同じ音を二重に重ねている。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "cuba-libre": {
+  "en": "Ten millilitres of lime against 120 of cola — a small acid dose that is the entire difference between this and a plain rum and coke. Built in the glass, the lime has to go in before the ice settles the layers.",
+  "ja": "コーラ120mlに対してライム10ml。この小さな酸が、ただのラムコークとの全ての違い。グラスの中で作る以上、氷が層を落ち着かせる前にライムを入れる必要がある。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "french-75": {
+  "en": "A two-stage build: a gin sour is shaken first, then lengthened with Champagne in the flute. The wine is never shaken — its gas is the texture — so the drink is assembled from two techniques in sequence.",
+  "ja": "2段構えの作り方。まずジンサワーをシェイクし、フルートの中でシャンパンで伸ばす。ワインは決して振らない――ガスこそが質感だから。2つの技法を順に組み立てる一杯。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "french-connection": {
+  "en": "Equal pours, built in the glass, no citrus and no bitters. Amaretto's almond sweetness set against cognac's grape spirit — the Godfather's formula translated from Scotch into French brandy.",
+  "ja": "同量をグラスでビルド。柑橘もビターズもなし。アーモンドの甘さとブドウのスピリッツの対話で、ゴッドファーザーの公式をスコッチからフランスのブランデーへ翻訳した一杯。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "garibaldi": {
+  "en": "The technique hides in the juice: freshly squeezed, aerated orange juice changes the texture of a two-ingredient drink entirely. At 45:120 the Campari supplies bitter and colour while the juice supplies the body — a long drink, not a spritz.",
+  "ja": "技法はジュースに隠れている。絞りたてで空気を含んだオレンジジュースが、2材料の質感をまるごと変える。45:120でカンパリが苦味と色を、ジュースが体を担う。スプリッツではなくロングドリンク。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "grasshopper": {
+  "en": "Equal thirds again, but look at the colour decision: the cacao is white, so the green comes only from the menthe and stays pure. Two liqueurs and cream, and the spec's quietest choice is a visual one.",
+  "ja": "またも3等分。ただし色の判断に注目。カカオはホワイトなので、緑はミントだけから来て濁らない。2つのリキュールとクリーム――このレシピで最も静かな選択は視覚の選択。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "hemingway-special": {
+  "en": "Sugar is removed and maraschino put in its place — the sweetener becomes a flavouring. Grapefruit replaces the Daiquiri's lime-only acid with a broader, bitterer citrus; read it as an edit of the Daiquiri card, line by line.",
+  "ja": "砂糖を外してマラスキーノに置換。甘味料が風味付けに変わる。酸もライム単独からグレープフルーツへ広がり苦味を帯びる。ダイキリのカードへの編集として、一行ずつ読む一杯。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "horses-neck": {
+  "en": "The garnish is one whole lemon rind cut as a single spiral — it perfumes the drink continuously as it sits in the liquid, unlike a twist that is expressed once and dropped. The optional dash of bitters is the only variable the spec allows.",
+  "ja": "ガーニッシュはレモン1個分の皮を一続きの螺旋に切ったもの。絞って落とすツイストと違い、液体に浸かり続けて香りを出し続ける。任意のビターズ1ダッシュが、このレシピで許された唯一の変数。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "irish-coffee": {
+  "en": "A temperature build: hot coffee below, chilled cream above, and the cream must float so the coffee is drunk through it. The back of the spoon is the tool that keeps the layers apart — technique as structure.",
+  "ja": "温度の建築。下は熱いコーヒー、上は冷えたクリーム。クリームを浮かせ、その層を通して飲ませる。層を分ける道具はスプーンの背――技法そのものが構造になっている。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "kir": {
+  "en": "The cassis goes in first and the wine over it — the pour order makes the gradient and lets the first tilt set the mix. At 10:90 the liqueur seasons the wine, the inverse of a liqueur-led drink.",
+  "ja": "カシスを先に入れてワインを注ぐ。注ぐ順序がグラデーションを作り、最初の傾けで混ざり具合が決まる。10:90でリキュールはワインの調味料。リキュール主導の飲み物の逆転。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "lemon-drop-martini": {
+  "en": "A sour in miniature — 30:20:15 — served up and frost-cold, where the triple sec must supply both the sweetness and the orange aroma against straight lemon. Nothing lengthens it; the chill is the only softener.",
+  "ja": "ミニチュアのサワー。30:20:15をアップで霜が付くほど冷やし、トリプルセックが甘さとオレンジの香りを同時に担って素のレモンと向き合う。伸ばすものはなく、和らげるのは冷たさだけ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "long-island-iced-tea": {
+  "en": "Five spirits at 15 ml each — no single base, so the flavour is a blended average, deliberately anonymous under lemon, syrup and cola. The disguise works because the cola and lemon mask the seams between five equal small pours.",
+  "ja": "5つのスピリッツが15mlずつ。単独の土台がなく、味は平均化されてレモンとシロップとコーラの下で意図的に匿名になる。コーラとレモンが5つの継ぎ目を隠すからこそ変装が成立する。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "mai-tai": {
+  "en": "Read the sweetening as three layers, not one: orgeat brings almond, curaçao brings orange peel, and a quiet 7.5 ml of simple syrup tops up what the lime needs. Two rums underneath give those layers something dark to sit on.",
+  "ja": "甘味は1つではなく3層として読む。オルジェットのアーモンド、キュラソーのオレンジの皮、そしてライムの要求を静かに満たすシンプルシロップ7.5ml。その下で2種のラムが層の受け皿になる。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "margarita": {
+  "en": "Tequila leads at 50 ml with triple sec and lime close behind — a spirit-forward sour, not a juice drink. The salt is a half rim, and optional: rotate the glass and half your sips are salted, half are not.",
+  "ja": "テキーラ50mlが前に出て、トリプルセックとライムがすぐ後ろ。ジュースの飲み物ではなくスピリッツ主導のサワー。塩は半周だけ、しかも任意。グラスを回せば、塩のある一口とない一口が交互に来る。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "mimosa": {
+  "en": "Strictly equal parts, poured gently — juice first, then the wine over it, so the wine's gas survives the pour. Stir any harder and it becomes flat orange wine; the technique here is restraint.",
+  "ja": "厳密に同量、静かに注ぐ。ジュースが先、ワインはその上から。ガスの抜けない注ぎ方。強く混ぜればただの気の抜けたオレンジワインになる。ここでの技法は抑制。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "mint-julep": {
+  "en": "The cup is part of the recipe: metal, cracked ice, and stirring until the outside frosts — the frost is the signal that temperature and dilution have arrived together. The mint is muddled gently with sugar and water before the ice, so its oil seasons the cup itself.",
+  "ja": "カップ自体がレシピの一部。金属、クラックドアイス、外側に霜が付くまでステア。霜は温度と加水が同時に到達した合図。ミントは氷の前に砂糖と水で静かに潰し、油でカップ自体を調味する。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "mojito": {
+  "en": "Unusually, the mint is muddled in the shaker and the drink is shaken, then strained over fresh ice before the soda — the IBA (International Bartenders Association) method makes a cleaner, more diluted Mojito than the built-in-the-glass style most drinkers know.",
+  "ja": "珍しいことに、ミントはシェイカーで潰してシェイクし、新しい氷へ濾してからソーダを足す。IBA（国際バーテンダー協会）の作り方は、グラスで作る一般的なスタイルより澄んで加水の効いたモヒートになる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "moscow-mule": {
+  "en": "Ginger beer, not ginger ale — the heat and body come from the stronger brew, at 120 ml against 45 of vodka. The vodka is chosen precisely because it disappears: the drink is a delivery system for ginger and lime.",
+  "ja": "ジンジャーエールではなくジンジャービア。辛さと体は強い方から来て、ウォッカ45mlに対し120ml。ウォッカは消えるからこそ選ばれている。これはジンジャーとライムの配送システム。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "pina-colada": {
+  "en": "Blended, not shaken — the electric blender is written into the method, and the emulsion of coconut cream and pineapple it produces is the drink. The build runs fruit-and-cream heavy: 80 ml against 50 of rum.",
+  "ja": "シェイクではなくブレンド。電動ブレンダーが作り方に明記され、ココナッツクリームとパイナップルの乳化こそがこの一杯。ラム50mlに対し果実とクリームで80mlという果実側の重い配合。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "pisco-sour": {
+  "en": "A whole raw egg white for one drink — the fullest foam spec in the canon — and the Amargo dashes land on the foam, not in the drink. Aroma sits on the surface, so the first sensation is scent, then citrus, then pisco.",
+  "ja": "1杯に生卵白まる1個分。正典で最も厚い泡の指定。そしてアマルゴは泡の上に落とす。香りが表面に座るので、感覚の順序は香り、柑橘、ピスコとなる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "rabo-de-galo": {
+  "en": "Stirred briefly in the rocks glass it is served in — a Manhattan frame re-based on cachaça, with Cynar's artichoke bitterness under the vermouth. Set it beside the Manhattan card and watch the proportions hold while the base spirit's character changes everything.",
+  "ja": "提供するロックグラスの中で短くステア。マンハッタンの骨格をカシャーサに置き換え、ベルモットの下にチナールのアーティチョークの苦味。マンハッタンのカードと並べると、比率は同じでも土台の個性が全てを変えるのが分かる。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "sea-breeze": {
+  "en": "Two juices of different tempers — cranberry tart, grapefruit bitter — layered over a neutral base, built in the glass at highball length. It is its era's vodka-highball template: spirit plus juice, no shaking, no syrup.",
+  "ja": "性質の違う2つのジュース――クランベリーの酸味とグレープフルーツの苦味――を中立な土台の上に重ね、ハイボールの長さでビルド。シェイクなし、シロップなし。時代を映すウォッカハイボールの雛形。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "sex-on-the-beach": {
+  "en": "Sweetness arrives from three directions — schnapps, orange juice, cranberry — with no added syrup and no citrus juice at all. The balance therefore depends on the juices' own sugar, which is why the spec insists on fresh orange.",
+  "ja": "甘さは3方向から来る。シュナップス、オレンジ、クランベリー。追加のシロップも柑橘ジュースもない。だからバランスはジュース自体の糖に依存し、レシピが絞りたてのオレンジを指定する理由もそこにある。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "singapore-sling": {
+  "en": "Eight ingredients — the longest list in its category — a gin sling lengthened with pineapple until the juice is the largest pour. Underneath, Bénédictine and cherry liqueur form the herbal-spice layer the pineapple would otherwise flatten.",
+  "ja": "材料は8つ。カテゴリー最長のリストで、ジン・スリングをパイナップルで伸ばし、ジュースが最大の分量になる。その下でベネディクティンとチェリーリキュールが、パイナップルに潰されがちなハーブとスパイスの層を作る。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "tequila-sunrise": {
+  "en": "The method forbids stirring after the grenadine goes in — density does the garnishing, the syrup sinking through the juice to grade the colour. Its appearance is a pouring sequence, not a decoration.",
+  "ja": "グレナデンを入れた後は混ぜるな、と作り方が禁じている。比重がガーニッシュを務め、シロップが沈みながら色を階調させる。見た目は装飾ではなく注ぐ手順そのもの。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "vesper": {
+  "en": "Shaken, against the Martini's stirred rule — Fleming's text specified the shake, and the canon kept it. Vodka at 15 ml thins the gin's botanicals while Lillet stands in for vermouth: a Martini edited by a novelist.",
+  "ja": "マティーニのステアの掟に反してシェイク。フレミングの本文がそう指定し、正典がそれを残した。ウォッカ15mlがジンのボタニカルを薄め、リレがベルモットの座に就く。小説家に編集されたマティーニ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "zombie": {
+  "en": "The Pernod is dosed in drops — six — inside a build of some 190 ml: anise as a background frequency under three rums. And Donn's Mix, grapefruit with cinnamon syrup, is a compound ingredient — a recipe inside the recipe.",
+  "ja": "ペルノは6滴。総量190mlほどの構成の中で、アニスは3種のラムの下に敷く背景の周波数。そしてドンズ・ミックス（グレープフルーツとシナモンシロップ）は複合材料――レシピの中のレシピ。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "bees-knees": {
+  "en": "Two citrus juices, not one — lemon for acid, orange for breadth — and the honey is dissolved into them before the gin arrives. The order matters: honey will not dissolve properly once the drink is iced and cold.",
+  "ja": "柑橘は1つではなく2つ。レモンが酸、オレンジが広がり。蜂蜜はジンが来る前にジュースへ溶かし込む。順序が要で、氷で冷えた後では蜂蜜はきちんと溶けない。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "bramble": {
+  "en": "The crème de mûre is poured over the finished drink in a circular motion, so it bleeds down through the crushed ice — the drink is served mid-mix, still changing as it settles. The crushed ice is structural: it slows and streaks the liqueur's descent.",
+  "ja": "クレーム・ド・ミュールは完成した一杯の上から円を描いて注ぎ、クラッシュドアイスを伝って滲み落ちる。混ざり切る途中の姿で提供される。クラッシュドアイスは構造材で、リキュールの落下を遅らせ、筋を作る。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "canchanchara": {
+  "en": "The honey mixture is spread over the bottom and sides of the glass before the ice and spirit go in — the glass is seasoned like a pan. Stirring then runs from bottom to top, pulling that coating up through the drink.",
+  "ja": "蜂蜜の混合液は、氷とスピリッツの前にグラスの底と側面へ塗り広げる。鍋に下味を付けるような仕込み。その後のステアは底から上へ、その膜を一杯全体に引き上げていく。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "chartreuse-swizzle": {
+  "en": "The base is a liqueur, not a spirit — 45 ml of green Chartreuse carries the drink, with falernum and pineapple in support. Swizzling over pebble ice aerates and frosts at once; the dilution is the technique's product.",
+  "ja": "土台はスピリッツではなくリキュール。グリーンシャルトリューズ45mlが一杯を担い、ファレルナムとパイナップルが支える。ペブルアイスでのスウィズルは空気を含ませ霜を付け、加水自体が技法の産物になる。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "dark-n-stormy": {
+  "en": "The rum is floated on top of the ginger beer, so the drink starts dark and strong and lightens as the layers merge in the glass. The float is not decoration — it sequences the flavours from the first sip to the last.",
+  "ja": "ラムはジンジャービアの上にフロートさせる。飲み始めは暗く強く、層が混ざるにつれて軽くなる。フロートは装飾ではなく、最初の一口から最後までの味の順序付け。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "dons-special-daiquiri": {
+  "en": "Flash-blended in a milkshake mixer rather than shaken — a few seconds of machine blending with crushed ice gives the aerated texture. Two sweeteners, passion fruit syrup and honey syrup, layer tart fruit over floral honey.",
+  "ja": "シェイクではなくミルクシェイクミキサーでフラッシュブレンド。クラッシュドアイスと数秒の機械攪拌が空気を含んだ質感を作る。パッションフルーツと蜂蜜、2つの甘味料が酸のある果実と花の蜂蜜を重ねる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "espresso-martini": {
+  "en": "The foam is made in the shaker, not poured — a fresh, hot espresso helps the shake build the crema the drink is judged by. Coffee liqueur at 30 ml now outweighs the sugar syrup three to one: coffee leads, sweetness follows.",
+  "ja": "泡は注ぐものではなくシェイカーの中で作る。淹れたての熱いエスプレッソがクレマ作りを助ける。コーヒーリキュール30mlはシロップの3倍。コーヒーが主導し、甘さが従う配合。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "fernandito": {
+  "en": "Fernet at a full 50 ml is a base-spirit pour of a liqueur most bars dose in dashes — and the cola is left unmeasured, 'top up', so the ratio belongs to the drinker. The usual hierarchy, spirit lengthened by mixer, is reversed onto an amaro.",
+  "ja": "フェルネット50mlは、普通はダッシュで使うリキュールをベーススピリッツとして注ぐ量。コーラは「満たす」で計量されず、比率は飲み手のもの。スピリッツを割材で伸ばす通常の上下関係が、アマーロを主役に逆転している。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "french-martini": {
+  "en": "Pineapple at only 15 ml — far less than juice-led drinks — because its job is foam, not volume: pineapple whips the shake into the froth this drink is served for. The lemon oil expressed over the top is the only garnish gesture.",
+  "ja": "パイナップルは15mlだけ。ジュース主導の飲み物より遥かに少なく、仕事は量ではなく泡。パイナップルがシェイクを泡立て、その泡こそがこの一杯の売り。表面に絞るレモンの油が唯一のガーニッシュの所作。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "gin-basil-smash": {
+  "en": "Ten whole basil leaves are an ingredient measured like produce, not a garnish — shaken into the drink, they green it and season it throughout. The herbal note comes from fresh leaf, not from the gin's botanicals.",
+  "ja": "バジル10枚はガーニッシュではなく農産物のように計量される材料。シェイクで一杯全体に行き渡り、色と風味を付ける。ハーブの音はジンのボタニカルではなく生の葉から来る。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "grand-margarita": {
+  "en": "Grand Marnier replaces triple sec and rises to 30 ml — the orange liqueur becomes a co-base, bringing its cognac weight with it. The salt rim here is full, where the classic Margarita's is half and optional: read the two cards together.",
+  "ja": "グランマルニエがトリプルセックに代わり30mlへ増える。オレンジリキュールがコニャックの重さを伴って共同ベースになる。塩はクラシック版の半周・任意に対し、こちらは全周。2枚のカードを並べて読む一杯。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "iba-tiki": {
+  "en": "Two rums from one house, split by smoke, with amaretto and Frangelico in small doses under the passion fruit. The ginger is muddled first, before any liquid — the spice is extracted into the shaker, not floated later as garnish.",
+  "ja": "同じ造り手のラムをスモークの有無で2分割し、アマレットとフランジェリコを少量ずつパッションフルーツの下に敷く。生姜は液体より先に潰す。スパイスは後乗せの飾りではなくシェイカーの中で抽出される。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "illegal": {
+  "en": "Mezcal leads, but 15 ml of overproof rum raises the proof behind it — the rum is there for heat and body, not flavour identity. Falernum and a bar spoon of maraschino spice a sour frame that stays a daiquiri's close cousin.",
+  "ja": "メスカルが主導し、オーバープルーフラム15mlが後ろで度数を押し上げる。ラムの仕事は味の主張ではなく熱と体。ファレルナムとバースプーンのマラスキーノが香辛する骨格は、ダイキリの近縁のサワーのまま。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "jungle-bird": {
+  "en": "Campari inside a tiki build is the anomaly to watch: Italian bitterness set against pineapple and blackstrap molasses depth. At 22.5 ml it is a full ingredient, not a dash — the sweet-fruit frame is made to carry bitter.",
+  "ja": "ティキの構成にカンパリが入る、その異物感が見どころ。イタリアの苦味がパイナップルとブラックストラップの深みにぶつかる。22.5mlはダッシュではなく正規の材料で、甘い果実の骨格に苦味を運ばせる作り。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "missionarys-downfall": {
+  "en": "The mint and pineapple chunks are blended into the drink, not strained out — the solids become the texture. Honey mix at 30 ml is the joint-largest pour, so sweetness is built into the body, and the peach brandy at 15 ml is the quiet second spirit.",
+  "ja": "ミントとパイナップルの塊は濾し出さずブレンドして一杯の中に残す。固形物が質感になる。ハニーミックス30mlは最大級の分量で甘さは体の内部に組み込まれ、ピーチブランデー15mlが静かな第二のスピリッツ。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "naked-and-famous": {
+  "en": "Equal parts again, but every corner is swapped: mezcal for gin, yellow for green Chartreuse, Aperol for maraschino. The frame survives three substitutions — the Last Word's invention was its structure, not its ingredients.",
+  "ja": "またも同量配合。ただし全ての角が入れ替わっている。メスカル、イエローシャルトリューズ、アペロール。3つの置換に骨格が耐える――ラストワードの発明は材料ではなく構造だった、という証明。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "new-york-sour": {
+  "en": "The wine float is 15 ml poured over a finished sour — the first sips run through wine into whiskey. The few drops of egg white matter out of proportion: the foam they make is the surface the wine rests on.",
+  "ja": "ワインのフロートは完成したサワーの上に注ぐ15ml。最初の一口はワインを通ってウイスキーへ抜ける。数滴の卵白は量以上の仕事をする。その泡こそワインが休む表面になる。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "old-cuban": {
+  "en": "The sparkling wine is added after the shake, in the glass — and at 60 ml it is the largest pour in the drink. A Mojito's mint and lime are lengthened with wine instead of soda: the same skeleton with a longer, drier finish.",
+  "ja": "スパークリングワインはシェイクの後、グラスで加える。しかも60mlでこの一杯最大の分量。モヒートのミントとライムをソーダではなくワインで伸ばす。骨格は同じで、余韻は長く乾く。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "paloma": {
+  "en": "The lime is only 5 ml — a squeeze, not a measure — because the grapefruit soda carries the acid and the bitterness. And the pinch of salt goes into the drink itself, not on the rim: seasoning dissolved, not licked.",
+  "ja": "ライムは5mlだけ。計量というより一絞り。酸と苦味はグレープフルーツソーダが担う。そして塩ひとつまみは縁ではなく中へ。舐める調味ではなく溶かす調味。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "paper-plane": {
+  "en": "All four pours at 30 ml, and two of them are amari of opposite tempers — Nonino soft and orange-led, Aperol bright and bitter. The lemon must mediate between bourbon and two bittersweet liqueurs poured at equal strength.",
+  "ja": "4つ全て30ml。そのうち2つは気性の違うアマーロ――ノニーノは柔らかくオレンジ主導、アペロールは明るく苦い。同量で注がれたバーボンと2つの甘苦いリキュールの間を、レモンが取り持つ構造。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "penicillin": {
+  "en": "The Islay whisky is floated, never shaken in — the smoke stays on the surface, so aroma arrives before flavour. Underneath, raw ginger is muddled into a honey-lemon sour: heat below, smoke above, blended scotch in the middle.",
+  "ja": "アイラのウイスキーは混ぜずにフロートさせる。煙は表面に留まり、香りが味より先に届く。その下では生姜を蜂蜜とレモンのサワーに潰し込む。下に熱、上に煙、真ん中にブレンデッドスコッチ。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "pisco-punch": {
+  "en": "The cloves are mashed into the syrup before anything else is poured — the spice is infused at the start, then double-strained out so none of it reaches the glass. Dry white wine is stirred in last, over the top, as the lengthener.",
+  "ja": "クローブは他の何より先にシロップへ潰し込む。スパイスは最初に抽出し、ダブルストレインで一片もグラスに入れない。ドライな白ワインは最後に上から静かに混ぜる伸ばし役。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "porn-star-martini": {
+  "en": "The Champagne is served beside the drink, not in it — a palate cleanser between sips of a rich, sweet build. Passion fruit appears three ways: liqueur, purée and fresh garnish — one flavour at three intensities.",
+  "ja": "シャンパンは中ではなく傍らに供される。濃く甘い一杯の合間に口を洗うための別添え。パッションフルーツはリキュール、ピューレ、生のガーニッシュと3通り――1つの味を3つの強さで。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "russian-spring-punch": {
+  "en": "A cassis sour is shaken first, then lengthened with sparkling wine over ice in a tall glass — two builds in sequence, like the French 75. The vodka is the smallest pour; the wine and the cassis carry the drink.",
+  "ja": "まずカシスのサワーをシェイクし、背の高いグラスの氷の上でスパークリングワインで伸ばす。フレンチ75と同じ2段構え。ウォッカは最小の分量で、一杯を運ぶのはワインとカシス。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "sherry-cobbler": {
+  "en": "The fruit is shaken in the drink — orange and lemon wheels go into the shaker with the two sherries — and then fresh fruit garnishes the crushed ice. At equal pours the sherries make a low-proof base that ice and fruit, not alcohol, define.",
+  "ja": "果実は飲み物の中でシェイクされる。オレンジとレモンの輪切りが2種のシェリーと一緒にシェイカーへ入り、仕上げに生の果実がクラッシュドアイスを飾る。同量のシェリーは低アルコールの土台で、一杯を決めるのは度数ではなく氷と果実。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "south-side": {
+  "en": "Double-strained, unlike most mint drinks — the leaves come out completely, leaving a clear, pale drink that tastes of mint without showing it. The optional egg white drops soften a notably dry 60:30:15 sour.",
+  "ja": "ミントの飲み物では珍しくダブルストレイン。葉を完全に取り除き、澄んで淡い一杯がミントの姿を見せずにミントの味がする。任意の卵白数滴が、かなり辛口の60:30:15を和らげる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "spicy-fifty": {
+  "en": "The chilli is sliced fresh and shaken into the drink, then double-strained out — the heat is infused, not garnished, even though a whole chilli still decorates the glass. Vanilla and elderflower sweetness is the cushion that makes the heat drinkable.",
+  "ja": "唐辛子は生を薄切りにしてシェイクで一杯に移し、ダブルストレインで取り除く。辛さは飾りではなく抽出。グラスには丸ごと1本が飾られるが。バニラとエルダーフラワーの甘さが、その辛さを受け止めるクッション。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "spritz": {
+  "en": "The ratio is the recipe: 3:2 wine to Aperol with only a splash of soda, built over ice in the wine glass. Change the bitter — the IBA (International Bartenders Association)'s own note lists Campari, Cynar and Select — and a whole family stands behind this one pour.",
+  "ja": "比率こそレシピ。ワイン対アペロール3:2にソーダひと垂らし、ワイングラスに氷を入れてビルド。苦味料を替えれば――IBA（国際バーテンダー協会）自身の注記にカンパリ、チナール、セレクトとある――この一杯の背後に一家が控えている。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "suffering-bastard": {
+  "en": "Poured unstrained, ice and all, from shaker to glass — the shake's dilution and its ice become part of the serve. Two base spirits at 30 ml each are then lengthened with ginger beer: a split-base highball built for recovery.",
+  "ja": "濾さずに氷ごとシェイカーからグラスへ。シェイクの加水と氷が提供の一部になる。30mlずつの2つのベースをジンジャービアで伸ばす、回復のための分割ベース・ハイボール。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "three-dots-and-a-dash": {
+  "en": "Flash-blended with a full 12 ounces of crushed ice — the ice is by far the largest ingredient, and the blended texture is the drink. Agricole rhum leads the aged rum three to one, so grassy funk, not oak, is the base note.",
+  "ja": "クラッシュドアイス12オンスとフラッシュブレンド。氷が圧倒的に最大の材料で、ブレンドの質感こそが一杯そのもの。アグリコールがエイジドラムに3:1で勝ち、土台の音は樽ではなく草のファンク。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "tipperary": {
+  "en": "Green Chartreuse at 15 ml is a full partner here, not a rinse or a spoon — a third of the vermouth's volume, from one of the strongest liqueurs in the canon. The frame is the Manhattan's, but the herbal layer moves its centre of gravity.",
+  "ja": "グリーンシャルトリューズ15mlはリンスでもスプーン量でもなく正規の相棒。ベルモットの3分の1の量を、正典最強級のリキュールが占める。骨格はマンハッタンだが、ハーブの層が重心を移している。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "tommys-margarita": {
+  "en": "No orange liqueur at all — agave nectar does the sweetening, so the drink is agave in two forms, spirit and syrup, cut by lime. Served on the rocks rather than up, it dilutes as it sits and softens the 60 ml of tequila.",
+  "ja": "オレンジリキュールは皆無。甘味はアガベネクターで、アガベがスピリッツとシロップの2形態で入り、ライムが切る。アップではなくロックなので、置くほどに薄まりテキーラ60mlが和らいでいく。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "trinidad-sour": {
+  "en": "The inversion to watch: bitters at 45 ml are the base, and the rye — normally the base spirit — is cut back to a 15 ml modifier. The orgeat supplies the body a spirit would normally give; it is a sour built on a seasoning.",
+  "ja": "注目すべき逆転。ビターズ45mlが土台になり、通常は土台のライが15mlの調整役に下がる。スピリッツが与えるはずの体をオルジェットが担う。調味料の上に建てたサワー。",
+  "src": "General",
+  "srcJa": "一般"
+ },
+ "ve-n-to": {
+  "en": "Chamomile appears twice — infused in the honey mix and again as a cordial — doubling one flavour at two sweetness levels. And grappa, rarely a cocktail base, is treated exactly like a sour spirit: citrus, honey, foam.",
+  "ja": "カモミールは2度現れる。蜂蜜ミックスへの抽出と、コーディアルとして。1つの風味を2つの甘さの段階で重ねている。そしてカクテルの土台に珍しいグラッパが、柑橘・蜂蜜・泡というサワーの作法そのままで扱われる。",
+  "src": "IBA Official",
+  "srcJa": "IBA公式"
+ },
+ "army-and-navy": {
+  "en": "Orgeat replaces simple syrup in a gin sour, so the sweetener brings almond flavour and body along with the sugar — one pour sweetens and textures at once. Embury's 1948 original ran far more austere; this 8:3:2 build is the softened, modern reading of it.",
+  "ja": "ジンサワーのシンプルシロップをオルジェットに替えることで、甘味料がアーモンドの風味と体まで運んでくる。1つの注ぎが甘くし、質感も付ける。エンブリーの1948年の原典は遥かに厳格な配合で、この8:3:2は現代の和らいだ読み替え。",
+  "src": "Difford's Guide / Embury, The Fine Art of Mixing Drinks (1948)",
+  "srcJa": "Difford's Guide／Embury『The Fine Art of Mixing Drinks』（1948）"
+ },
+ "el-presidente": {
+  "en": "Two vermouths, dry and bianco, are blended 15:15 to tune the sweetness between them — a vermouth split used as a dial. Underneath, the grenadine at 2.5 ml is a colour-and-depth dose beneath the curaçao.",
+  "ja": "ドライとビアンコ、2つのベルモットを15:15で混ぜて甘さを中間に調律する。ベルモットの分割をダイヤルとして使う発想。その下でグレナデン2.5mlはキュラソーの下に色と深みを与える量。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "oaxaca-old-fashioned": {
+  "en": "Mezcal is only a quarter of the agave base — smoke as seasoning over the reposado's oak. The flamed orange twist is expressed over a stirred drink served on a large cube: minimal dilution, maximum aroma.",
+  "ja": "メスカルはアガベの土台の4分の1だけ。レポサドの樽香の上に煙を調味する分量。大きな氷に注いだステアの一杯へ、炎で炙ったオレンジを絞る。加水は最小、香りは最大。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "gold-rush": {
+  "en": "Honey syrup does two jobs — sweetener and flavour — in a three-ingredient sour with no egg white and no bitters. Served over one large cube it dilutes slowly, so the honey stays in front from the first sip to the last.",
+  "ja": "ハニーシロップが甘味と風味の二役を担う。卵白もビターズもない3材料のサワー。大きな氷1つに注ぐので薄まりは遅く、蜂蜜が最初の一口から最後まで前に居続ける。",
+  "src": "Punch",
+  "srcJa": "Punch"
+ },
+ "breakfast-martini": {
+  "en": "The marmalade must be stirred to dissolve before the ice and the shake — like the Daiquiri's sugar, the solid sweetener is handled first. A bar spoon of preserve also brings peel bitterness, so the sweetener seasons as well as sweetens.",
+  "ja": "マーマレードは氷とシェイクの前に溶かし切る。ダイキリの砂糖と同じく、固形の甘味料を先に処理する。バースプーン1杯のジャムは皮の苦味も運ぶので、この甘味料は調味料でもある。",
+  "src": "CLASS Magazine",
+  "srcJa": "CLASS Magazine"
+ },
+ "red-hook": {
+  "en": "Punt e Mes is a vermouth with its own bitter edge, so this Manhattan variant needs no bitters at all — one bottle does two jobs. Maraschino at 15 ml is also a full partner here, well above its usual spoon-and-dash doses.",
+  "ja": "プント・エ・メスは自ら苦味の刃を持つベルモットなので、このマンハッタン変種にビターズは要らない。1本が二役。マラスキーノ15mlも通常のスプーンやダッシュの量を超えた正規の相棒。",
+  "src": "Imbibe Magazine",
+  "srcJa": "Imbibe Magazine"
+ },
+ "industry-sour": {
+  "en": "Two liqueurs most bars dose in dashes are poured at a full 30 ml each, and the syrup and lime are raised to match — equal parts as an act of escalation. There is no base spirit to hide behind; everything in the glass is at liqueur strength.",
+  "ja": "普通はダッシュで使う2つのリキュールを各30mlで注ぎ、シロップとライムも同量に引き上げる。エスカレーションとしての同量配合。隠れる土台のスピリッツはなく、グラスの中身は全てリキュールの強さ。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "kingston-negroni": {
+  "en": "The equal-parts frame is left untouched — only the gin is swapped for Jamaican rum, whose ester funk pushes against the Campari in juniper's place. A one-variable experiment on the canon's most famous template.",
+  "ja": "同量配合の骨格は無傷。替えたのはジンからジャマイカンラムへの1点だけ。ジュニパーの代わりにエステルのファンクがカンパリと押し合う。正典で最も有名な雛形への単一変数の実験。",
+  "src": "Imbibe Magazine",
+  "srcJa": "Imbibe Magazine"
+ },
+ "division-bell": {
+  "en": "The grapefruit twist is expressed and discarded — aroma laid over the surface with nothing left in the glass. And the maraschino is kept on the shortest leash in the build, 7.5 ml under the Aperol's 22.5.",
+  "ja": "グレープフルーツのツイストは絞って捨てる。表面に香りだけを置き、グラスには何も残さない。マラスキーノは配合中最短のリードで、アペロール22.5mlの下に7.5ml。",
+  "src": "Liquor.com",
+  "srcJa": "Liquor.com"
+ },
+ "amaretto-sour": {
+  "en": "The rebuild's engine is proof: cask-proof bourbon at 22.5 ml gives a sweet liqueur the alcoholic spine the older version lacked. And the order is dry shake first, then wet — the egg white is foamed before it is chilled.",
+  "ja": "再構築のエンジンは度数。カスクプルーフのバーボン22.5mlが、旧版に欠けたアルコールの背骨を甘いリキュールに与える。順序も要で、ドライシェイクが先、氷は後。卵白は冷やす前に泡立てる。",
+  "src": "Imbibe Magazine",
+  "srcJa": "Imbibe Magazine"
+ },
+ "toronto": {
+  "en": "Fernet at 7.5 ml is a seasoning dose — this pour is far leaner than the Fernet-heavy proportions Embury printed in 1948. The same name covers two quite different drinks depending on which document you pour from.",
+  "ja": "フェルネット7.5mlは調味の量。エンブリーが1948年に載せたフェルネット寄りの配合より遥かに引き締まっている。同じ名前でも、どの文書から注ぐかで別の一杯になる好例。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "bijou": {
+  "en": "The modern build re-weights Harry Johnson's 1900 equal parts — vermouth now leads and the Chartreuse is cut to 15 ml. Watching which ingredient history chose to demote tells you how palates moved toward dryness.",
+  "ja": "現代の配合はハリー・ジョンソンの1900年の同量配合を組み替えた。ベルモットが主導し、シャルトリューズは15mlに減る。歴史がどの材料を降格させたかを見れば、味覚が辛口へ移った軌跡が読める。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "rob-roy": {
+  "en": "Scotch replaces rye in the Manhattan frame with no other change — a controlled swap that shows how much of the drink was the vermouth and bitters all along. The blended Scotch keeps the frame quiet and smooth.",
+  "ja": "マンハッタンの骨格でライをスコッチに替えただけの統制された置換。あの一杯のどれだけがベルモットとビターズの仕事だったかが見える。ブレンデッドスコッチが骨格を静かになめらかに保つ。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "bobby-burns": {
+  "en": "Equal pours of Scotch and vermouth make this rounder than a Rob Roy's 2:1, and the Bénédictine spoon adds honeyed herbs where bitters would normally go — there are no bitters in the glass at all.",
+  "ja": "スコッチとベルモットが同量で、ロブ・ロイの2:1より丸い。ベネディクティンのスプーン量が、通常ビターズの座に蜂蜜のハーブを置く。グラスにビターズは入っていない。",
+  "src": "Difford's Guide / The Savoy Cocktail Book (1930)",
+  "srcJa": "Difford's Guide／The Savoy Cocktail Book（1930）"
+ },
+ "bamboo": {
+  "en": "No base spirit at all — sherry and dry vermouth, both fortified wines, meet at equal volume for a drink at roughly wine strength. Two kinds of bitters do the seasoning a spirit's character would usually supply.",
+  "ja": "ベーススピリッツが存在しない。シェリーとドライベルモット、2つの酒精強化ワインが同量で出会い、度数はワイン程度。スピリッツの個性が担うはずの調味を、2種のビターズが引き受ける。",
+  "src": "VinePair",
+  "srcJa": "VinePair"
+ },
+ "adonis": {
+  "en": "Sherry leads the vermouth 45:30 — the nutty fino is the base and the vermouth the modifier, reversing the usual hierarchy of its era's vermouth drinks. Orange bitters alone season it, and nothing darkens the pale colour.",
+  "ja": "シェリーがベルモットに45:30で勝つ。ナッツ香のフィノが土台でベルモットが調整役。当時のベルモット飲料の通常の上下関係の逆転。調味はオレンジビターズだけで、淡い色を暗くするものは何もない。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "painkiller": {
+  "en": "The numbers are strengths: Pusser's grades this drink No. 1 to No. 4 by rum volume, and this card pours the No. 2 — 60 ml against 120 of pineapple. Cream of coconut, not coconut milk, gives the body, and nutmeg is grated over the finished drink.",
+  "ja": "数字は強さの等級。パッサーズはラムの量でNo.1からNo.4に分け、このカードはNo.2――パイナップル120mlに対しラム60ml。体を作るのはココナッツミルクではなくクリーム・オブ・ココナッツで、仕上げにナツメグを削る。",
+  "src": "Pusser's Rum (official)",
+  "srcJa": "Pusser's Rum 公式"
+ },
+ "saturn": {
+  "en": "A gin drink built like a tiki drink — blended with crushed ice and poured unstrained, so the dilution and texture are blended in rather than shaken. Passion fruit, orgeat and falernum layer around the botanical base in tiki fashion.",
+  "ja": "ジンの飲み物をティキの作法で建てる。クラッシュドアイスとブレンドして濾さずに注ぐので、加水と質感はシェイクではなくブレンドで作られる。パッションフルーツ、オルジェット、ファレルナムがボタニカルの土台をティキ式に層化する。",
+  "src": "Beachbum Berry Remixed (2010)",
+  "srcJa": "Beachbum Berry Remixed（2010）"
+ },
+ "jet-pilot": {
+  "en": "Three rums are graded by strength, the overproof at 22.5 ml setting the ceiling. Cinnamon syrup and falernum supply the spice layer, and the single dash of Herbstura — absinthe and Angostura pre-mixed — seasons the whole build at once.",
+  "ja": "3種のラムは強さの階調で、オーバープルーフ22.5mlが天井を決める。シナモンシロップとファレルナムがスパイスの層。ハーブステュラ（アブサンとアンゴスチュラの混合）1ダッシュが全体を一度に調味する。",
+  "src": "Smuggler's Cove (2016)",
+  "srcJa": "Smuggler's Cove（2016）"
+ },
+ "navy-grog": {
+  "en": "The ice cone is frozen around the straw before the drink is made — glassware, garnish and dilution plan in a single object. Three rums at equal 30 ml pours are balanced by honey mix and two citrus juices, lime and grapefruit together.",
+  "ja": "アイスコーンは飲み物を作る前にストローを芯に凍らせておく。器であり飾りであり加水計画でもある一個の物体。同量30mlの3種のラムを、ハニーミックスとライム＋グレープフルーツの2つの柑橘で受ける。",
+  "src": "Don the Beachcomber (1941)",
+  "srcJa": "Don the Beachcomber（1941）"
+ },
+ "blue-hawaiian": {
+  "en": "Cream of coconut is what separates this from Harry Yee's Blue Hawaii — the same blue curaçao colour with a richer body. Blended, it pours like a dyed Piña Colada, and the 7.5 ml of lime is the only acid against all that sweet.",
+  "ja": "ハリー・イーのブルー・ハワイとの違いはクリーム・オブ・ココナッツ。ブルーキュラソーの色は同じで体が濃い。ブレンドすれば染まったピニャコラーダのようで、その甘さ全体への酸はライム7.5mlだけ。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "caesar": {
+  "en": "Clamato — clam and tomato juice — is the base, making this a seafood-seasoned relative of the Bloody Mary, with Worcestershire and hot sauce already in the spec. The celery-salt rim seasons each sip from outside while the drink is seasoned within.",
+  "ja": "土台はクラマト――アサリとトマトのジュース。ウスターソースとホットソースまでレシピに入った、海の調味のブラッディ・マリーの親戚。内側が調味され、外側はセロリソルトの縁が一口ごとに効く。",
+  "src": "The Canadian Encyclopedia",
+  "srcJa": "The Canadian Encyclopedia"
+ },
+ "carajillo": {
+  "en": "Equal parts of only two ingredients, but the espresso must be cooled before it meets the ice or the shake turns watery. Licor 43's vanilla-citrus sweetness replaces any added sugar — the liqueur is sweetener and flavour at once.",
+  "ja": "2材料の同量配合。ただしエスプレッソは氷に会う前に冷ましておかないとシェイクが水っぽくなる。リコール43のバニラと柑橘の甘さが追加の砂糖の代わりで、リキュールが甘味料と風味を兼ねる。",
+  "src": "Imbibe Magazine",
+  "srcJa": "Imbibe Magazine"
+ },
+ "michelada": {
+  "en": "The beer goes in last, poured slowly down the side of a glass already holding the seasoned Clamato base — carbonation protected by the pour. The Tajín rim then puts chilli-salt on the outside of every sip.",
+  "ja": "ビールは最後。調味済みのクラマトの土台が入ったグラスの側面を伝わせて静かに注ぎ、炭酸を守る。タヒンの縁が、一口ごとの外側に唐辛子塩を付ける。",
+  "src": "Amigo Foods",
+  "srcJa": "Amigo Foods"
+ },
+ "pimms-cup": {
+  "en": "The fruit and cucumber are built into the glass in layers with the ice, not placed on top at the end — the garnish is distributed through the drink and flavours it as it sits. Two lengtheners, lemonade and ginger ale, split the topping between citrus and spice.",
+  "ja": "果実とキュウリは最後に乗せるのではなく、氷と層にしてグラスの中に建て込む。ガーニッシュが一杯全体に分布し、置くほどに味を移す。伸ばし役はレモネードとジンジャーエールの2つで、柑橘とスパイスに分担する。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "tinto-de-verano": {
+  "en": "Strictly one to one, wine to soda — no fruit, no spirits, no sweetening beyond the soda itself. It is sangría reduced to its minimum: the interest is in what Spain's everyday version leaves out.",
+  "ja": "ワイン対ソーダは厳密に1:1。果実なし、スピリッツなし、甘味はソーダ自身のみ。サングリアを最小まで削いだ姿で、見どころはスペインの日常版が何を省いたか。",
+  "src": "Saveur",
+  "srcJa": "Saveur"
+ },
+ "chilcano": {
+  "en": "The method caps the stirring — no more than a few turns — to keep the ginger ale's gas alive. The Angostura goes under the soda, so the bitters perfume the pisco base before the lengthener arrives.",
+  "ja": "作り方はステアを「数回まで」と制限する。ジンジャーエールのガスを生かすため。アンゴスチュラはソーダの下に入り、伸ばし役が来る前にピスコの土台へ香りを付ける。",
+  "src": "VinePair",
+  "srcJa": "VinePair"
+ },
+ "mizuwari": {
+  "en": "The whisky is stirred cold with ice first, and only then is the water added — chill and dilution in two deliberate stages. At 1:2.5 the water is the main ingredient; the drink is about temperature and softness, not strength.",
+  "ja": "まず氷でウイスキーだけを冷やしてステアし、それから水を足す。冷却と加水を2段階に分ける意図的なな手順。1:2.5では水こそ主材料で、この一杯の主題は強さではなく温度と柔らかさ。",
+  "src": "Suntory serving guide",
+  "srcJa": "サントリー提供ガイド"
+ },
+ "saketini": {
+  "en": "A whisper of gin — 2.5 ml — hides inside the vodka-and-sake build, seasoning it the way bitters would. Sake at 45 ml is nearly half the drink, so the texture is sake's softness carried on vodka's proof.",
+  "ja": "ジン2.5mlの囁きがウォッカと酒の構成の中に隠れ、ビターズのように調味する。酒45mlは一杯のほぼ半分で、質感はウォッカの度数に運ばれる酒の柔らかさ。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "matcha-martini": {
+  "en": "The matcha appears only in the rim, mixed 3:1 with powdered sugar — the tea flavours each sip from the glass's edge rather than clouding the drink. Around the vodka base sit five small wine-and-liqueur doses, the most layered spec on the Beyond shelf.",
+  "ja": "抹茶は縁にだけ、粉糖と3:1で混ぜて現れる。茶は一杯を濁らせず、グラスの縁から一口ごとに効く。ウォッカの土台の周りにワインとリキュールの小さな分量が5つ。Beyondの棚で最も層の多いレシピ。",
+  "src": "Difford's Guide",
+  "srcJa": "Difford's Guide"
+ },
+ "shirley-temple": {
+  "en": "The grenadine is poured over the ice first and the ginger ale added slowly — the same density layering as a Tequila Sunrise, in a drink with no alcohol at all. The two cherries go in before the pour, sitting inside the drink rather than on it.",
+  "ja": "グレナデンは氷の上に先に注ぎ、ジンジャーエールをゆっくり足す。テキーラサンライズと同じ比重の層化を、アルコール皆無の一杯で。チェリー2つは注ぐ前に入り、上ではなく中にある。",
+  "src": "Taste of Home",
+  "srcJa": "Taste of Home"
+ },
+ "seedlip-garden-tonic": {
+  "en": "Poured exactly like a gin and tonic — 50 ml of the spirit over ice, tonic at 125 — so the ritual and the proportions carry a drink whose 'spirit' is a garden distillation with no alcohol. The sugar snap pea garnish signals the flavour family before the first sip.",
+  "ja": "ジン＆トニックと寸分違わず注ぐ。氷の上にスピリッツ50ml、トニック125ml。その「スピリッツ」が無アルコールの庭の蒸留液でも、所作と比率が一杯を成立させる。スナップエンドウの飾りが、飲む前に風味の系統を知らせる。",
+  "src": "Seedlip (official serves)",
+  "srcJa": "Seedlip 公式サーブ"
+ },
+ "hugo-spritz": {
+  "en": "The Hugo keeps the spritz architecture — wine, a floral or bitter modifier, soda — but trades bitterness for perfume. Elderflower's aroma is volatile and the mint goes in fresh, so the build is gentle: everything is built straight into the iced glass and the stir is only enough to marry the bubbles. The fizz is the texture.",
+  "ja": "ヒューゴはスプリッツの骨格（ワイン、花か苦味の素材、ソーダ）を保ちながら、苦味を香りに替えた一杯。エルダーフラワーの香りは揮発性が高く、ミントは生のまま入る — だから作り方は静かで、氷のグラスに直接組み立て、ステアは泡を合わせる最小限に留める。泡こそが質感だからだ。",
+  "src": "VinePair; Prosecco DOC",
+  "srcJa": "VinePair; Prosecco DOC"
+ },
+ "sarti-spritz": {
+  "en": "A brand serve, not a bar invention: the ratio is the Aperol Spritz's 3:2:1 with the modifier swapped, so the whole difference is carried by one bottle — Sicilian blood orange up front, mango and passion fruit behind, and a lime slice instead of orange to cut the extra sweetness.",
+  "ja": "バーの発明ではなくブランドの公式サーブ。比率はアペロール・スプリッツの3:2:1そのままで、素材を1本替えただけ — 違いは全てサルティ・ローザが担う。前面にシチリアのブラッドオレンジ、後ろにマンゴーとパッションフルーツ。甘さが増す分、飾りはオレンジでなくライムになる。",
+  "src": "Campari Group — Sarti Rosa official serve",
+  "srcJa": "Campari Group — Sarti Rosa official serve"
+ },
+ "matchatini": {
+  "en": "Matcha is a suspension, not a solution: the powder is whisked into tea first, at 82°C — boiling water scorches it bitter — and only then meets the shaker. The egg white is structural, holding the whisked tea's foam and the drink's jade colour in one even layer instead of letting the powder settle.",
+  "ja": "抹茶は溶液ではなく懸濁液。まず82℃の湯で茶として点てる — 熱湯では苦く焦げる — それからシェイカーに合わせる。卵白は構造材で、点てた茶の泡と翡翠色を均一な層に保ち、粉が沈むのを防ぐ。",
+  "src": "BC Liquor Stores — MatchaTini",
+  "srcJa": "BC Liquor Stores — MatchaTini"
+ },
+ "phony-negroni": {
+  "en": "An RTD inverts the shelf's logic: there is no spec to balance because the balance was bottled. What the maker engineers instead is bite — quinine and a light carbonation supply the grip alcohol usually gives, and 30 botanicals are macerated one by one, in water rather than spirit, then assembled like an amaro.",
+  "ja": "RTDは棚の論理を反転させる。整えるべきスペックは無い — バランスは瓶詰め済みだからだ。作り手が設計するのは「刺激」で、キニーネと軽い炭酸がアルコールの掴みを担い、30種のボタニカルは酒精ではなく水に一つずつ浸漬され、アマーロのように組み立てられる。",
+  "src": "St. Agrestis; Skurnik (distributor)",
+  "srcJa": "St. Agrestis; Skurnik (distributor)"
+ },
+ "pickle-margarita": {
+  "en": "Brine is two seasonings in one pour — salt and acid — so it does not sit on top of the margarita, it re-seasons it: the agave is kept short because the brine's own jar sugar and the triple sec already sweeten, and the salt rim echoes rather than doubles the brine. Start at 15 ml if your pickles run salty; the margarita must stay in front, the pickle behind it.",
+  "ja": "漬け汁は1回の注ぎで2つの調味料 — 塩と酸。だからマルガリータの上に乗るのではなく、味付け自体を組み替える。瓶の砂糖とトリプルセックが既に甘いのでアガベは控えめに、塩のリムは漬け汁を倍増でなく反響させる。塩が強いピクルスなら15mlから。主役はマルガリータ、ピクルスは後ろに。",
+  "src": "Parade — viral Pickle Margarita review; Salty & Clever",
+  "srcJa": "Parade — viral Pickle Margarita review; Salty & Clever"
+ },
+ "frozen-espresso-martini": {
+  "en": "Blending changes where the air lives: a shaken espresso martini wears its foam as a cap, while the blender traps the air through the whole body, so the texture reads as soft-serve rather than drink-plus-head. The cost is dilution you cannot take back — everything must go in cold, and 15–20 seconds is the whole window between slush and soup.",
+  "ja": "ブレンドは空気の住処を変える。シェイクのエスプレッソ・マティーニは泡を帽子として被るが、ブレンダーでは空気が全体に閉じ込められ、質感は「飲み物＋泡」ではなくソフトクリームとして読める。代償は取り返せない加水 — 全て冷たく入れること、そしてスラッシュとスープの境は15〜20秒の窓だけ。",
+  "src": "Drink Lab — Frozen Espresso Martini",
+  "srcJa": "Drink Lab — Frozen Espresso Martini"
+ }
+}
