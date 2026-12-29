@@ -1,0 +1,25 @@
+{
+  "name": "cocktails-ios-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "COCKTAILS (バーの手帳) standalone iOS app — Capacitor 9 shell around the STUDIO cocktails room bundle.",
+  "scripts": {
+    "assemble": "node tools/assemble.cjs",
+    "sync": "npm run assemble && npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/network": "^9.0.0",
+    "@capacitor/preferences": "^9.0.0",
+    "@capacitor/share": "^9.0.0",
+    "@capacitor/splash-screen": "^9.0.0",
+    "@capacitor/status-bar": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "typescript": "^7.1.2"
+  }
+}

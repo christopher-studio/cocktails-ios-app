@@ -1,0 +1,9 @@
+node_modules/
+# www/ and ios/App/App/public ARE committed (VOCAB repo model): both
+# CI routes build from the committed assets and run no assembly step
+# (tools/assemble.cjs reads the canonical STUDIO source tree, which
+# exists only on the VM). CI runs `npx cap sync ios` after npm ci to
+# regenerate the SPM package/symlinks from the committed www/.
+ios/App/Pods/
+ios/DerivedData/
+.DS_Store
